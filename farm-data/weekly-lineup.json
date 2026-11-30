@@ -100,7 +100,7 @@
    "in_stock": true,
    "staple": false,
    "photo_file": "",
-   "photo_status": "BLOCKED — image link not captured yet: public TikTok Shop listing page shop.tiktok.com/product/1731004547250425888 returned 404 Not Found (nginx) on 2026-11-30; no saved image_urls in showcase-products.json, no image links captured",
+   "photo_status": "BLOCKED — image link not captured yet: public TikTok Shop listing page shop.tiktok.com/product/1731004547250425888 returned 404 Not Found (nginx) on 2026-11-30, re-verified in a live browser at 10:59 AM EST (initial load + reload, tab title '404 Not Found', no product images); no saved image_urls in showcase-products.json, no image links captured",
    "selling_points": [
     "9x7 glueless synthetic C-part layered wig, as listed",
     "Wear-and-go lace front straight wig, as listed",

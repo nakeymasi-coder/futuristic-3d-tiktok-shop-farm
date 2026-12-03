@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 13:59",
+  "generated_at": "2026-12-03 14:57",
   "rules_version": "2026-11-26a",
   "freeze": "ON",
   "runs": [
@@ -139,12 +139,12 @@
       "model": "",
       "mode": "",
       "account": "@glamorousgrammyglowup",
-      "headline": "STOPPED at Step 3 (Pick) — BLOCKED: the pick 'BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth' is not in the saved showcase list (farm-data/showcase-products.json)",
-      "state": "STOPPED",
-      "open_step": 3,
-      "open_step_name": "Pick",
-      "needs": "sent back to TikTok Shop Agent: BLOCKED: the pick 'BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth' is not in the saved showcase list (farm-data/showcase-products.json)",
-      "owner": "TikTok Shop Agent",
+      "headline": "BLOCKED at Step 6 (Script) — an approval is on file but it is not Mila's signed verdict (no valid signature) — a typed 'checker: Mila' never counts — waiting on Mila's signed script approval",
+      "state": "BLOCKED",
+      "open_step": 6,
+      "open_step_name": "Script",
+      "needs": "Mila — needs: an AI model (Claude, Muse/Indigo or another assigned agent) to do the writing — the runner itself never writes",
+      "owner": "Mila",
       "steps": [
         {
           "n": 1,
@@ -163,22 +163,22 @@
         {
           "n": 3,
           "name": "Pick",
-          "state": "INVALID",
-          "reason": "BLOCKED: the pick 'BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth' is not in the saved showcase list (farm-data/showcase-products.json)",
+          "state": "CLEARED",
+          "reason": "pick recorded: BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth",
           "agent": "TikTok Shop Agent"
         },
         {
           "n": 4,
           "name": "Product Photo",
-          "state": "BLOCKED",
-          "reason": "evidence exists, but an earlier gate has not cleared: listing photo attached: bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+          "state": "CLEARED",
+          "reason": "listing photo attached: bask-lather-scalp-stimulator-listing-1729385609961706380.png",
           "agent": "TikTok Shop Agent (grabs the listing photo)"
         },
         {
           "n": 5,
           "name": "Photo Match Check",
-          "state": "BLOCKED",
-          "reason": "evidence exists, but an earlier gate has not cleared: photo MATCH recorded by Photo Match Checker (grabber: TikTok Shop Agent) against the listing's own image",
+          "state": "CLEARED",
+          "reason": "photo MATCH recorded by Photo Match Checker (grabber: TikTok Shop Agent) against the listing's own image",
           "agent": "A checker who did not grab the photo"
         },
         {
@@ -533,20 +533,33 @@
           ],
           "output": "expected: steps/step3-pick/pick.md",
           "result": "sent back"
+        },
+        {
+          "at": "2026-12-03 14:57",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "dcb15a000aeb5c21440c45e34ae3a2a64ba26c945f4b57348c5291a798f4f11f"
+            }
+          ],
+          "output": "expected: Mila's approval or send-back",
+          "result": "waiting on Mila"
         }
       ],
       "open_job": {
-        "step": 3,
-        "agent": "TikTok Shop Agent",
-        "job_file": "steps/step3-pick/JOB.md",
-        "job": "Pick the day's product from this week's lineup (farm-data/weekly-lineup.json). Start with the stock and price check: a sold-out product gets skipped and the next one is picked. Write the pick record with a 'product:' line (exact listing name) and the listing ID or link.",
+        "step": 6,
+        "agent": "Mila",
+        "job_file": "steps/step6-script/JOB.md",
+        "job": "Read the script against the farm laws and the real listing photo. Place your verdict ONLY by running the Mila sign workflow (mila-sign.yml) with run <run>, step 6, verdict APPROVE or SENDBACK, notes listing every fix, and your own session id; it signs with the key only it holds and approves or sends back to the Story Agent. Your approval covers this exact script; the Casting / Image Agent starts the moment you approve. Glam is not asked; she rules once, on the finished video.",
         "needs": [
-          "TikTok Shop Streamer Desktop / LIVE Manager (Glam signs it in herself) for the stock and price check on the picked product"
+          "Mila (an AI agent) to read the script against the farm laws"
         ],
-        "since": "2026-11-25 17:29",
-        "sent_back": [
-          "BLOCKED: the pick 'BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth' is not in the saved showcase list (farm-data/showcase-products.json)"
-        ]
+        "since": "2026-12-03 14:57",
+        "sent_back": []
       }
     },
     {

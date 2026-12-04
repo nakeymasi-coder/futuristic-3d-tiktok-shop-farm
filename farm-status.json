@@ -1272,6 +1272,138 @@
           ],
           "output": "expected: steps/step10-qc/mila-verdict.md",
           "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-12-03 14:57",
+          "from": "Mila",
+          "to": "TikTok Shop Agent",
+          "step": 3,
+          "what": "SENT BACK to TikTok Shop Agent: BLOCKED: the pick 'Turmeric + Honey Body Oil - Plant-Based Body Care Massage Oil, Gentle Hydrating Moisture-Booster, 7-Day Turmeric Aid, Nourishing Antioxidant Self Care Product, Winter Warmth for Adults, All Skin Types, 200ml' is not in the saved showcase list (farm-data/showcase-products.json)",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "593331334a96b5b0321ed6fd798fa98d110429bb8c492f26e5a28e839a5f04ed"
+            }
+          ],
+          "output": "expected: steps/step3-pick/pick.md",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-12-03 15:58",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "73d74edb5dac3ae63fa8eee5c097708947f895f92b03d35beffefb4c015a9c19"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "82e085e093bca804e44eafebf74ef5e0fb391ca1e5d8ef8c9dc741c6ed2d0e3d"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "f338bfcf09402d52eeecd962ca73869b5f7a7370acefd232a3d4f262be975263"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "e3b61c1154c5a1073eca20d2b99db012d6481c1cd2a91c94f0f240b1bd8f6fcd"
+            },
+            {
+              "file": "steps/step9-builds/FINAL.mp4",
+              "sha256": "3b9924254e33a5dbb41e02053bbad253e52f500e2b24fa7e23dfa8270c7c7b2b"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step10-qc/mila-verdict.md",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-12-03 15:58",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "73d74edb5dac3ae63fa8eee5c097708947f895f92b03d35beffefb4c015a9c19"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "82e085e093bca804e44eafebf74ef5e0fb391ca1e5d8ef8c9dc741c6ed2d0e3d"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "f338bfcf09402d52eeecd962ca73869b5f7a7370acefd232a3d4f262be975263"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "e3b61c1154c5a1073eca20d2b99db012d6481c1cd2a91c94f0f240b1bd8f6fcd"
+            },
+            {
+              "file": "steps/step9-builds/FINAL.mp4",
+              "sha256": "3b9924254e33a5dbb41e02053bbad253e52f500e2b24fa7e23dfa8270c7c7b2b"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step10-qc/mila-verdict.md",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-12-03 15:58",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "73d74edb5dac3ae63fa8eee5c097708947f895f92b03d35beffefb4c015a9c19"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "82e085e093bca804e44eafebf74ef5e0fb391ca1e5d8ef8c9dc741c6ed2d0e3d"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "f338bfcf09402d52eeecd962ca73869b5f7a7370acefd232a3d4f262be975263"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "e3b61c1154c5a1073eca20d2b99db012d6481c1cd2a91c94f0f240b1bd8f6fcd"
+            },
+            {
+              "file": "steps/step9-builds/FINAL.mp4",
+              "sha256": "3b9924254e33a5dbb41e02053bbad253e52f500e2b24fa7e23dfa8270c7c7b2b"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step10-qc/mila-verdict.md",
+          "result": "waiting on Mila"
         }
       ],
       "open_job": {
@@ -1282,7 +1414,7 @@
         "needs": [
           "Mila (an AI agent that can watch the video frame by frame and hear the audio)"
         ],
-        "since": "2026-11-26 18:57",
+        "since": "2026-12-03 15:58",
         "sent_back": []
       }
     }

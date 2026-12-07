@@ -1,4 +1,4 @@
-# Selling points — Mild 2-Piece Turmeric Face Care Set - Foam Cleansing Mousse, Kojic Acid Soap, Gentle Plant Daily Sum
+# Selling points — Mild 2-Piece Turmeric Face Care Set - Foam Cleansing Mousse, Kojic Acid Soap, Gentle Plant Daily Summer Cleanser, Clears Daily Residue with Soft Touch, Leaves Skin Soft, Smooth, and Fresh, Facial Care Products for Gifting
 
 Listing ID: 1732446575060619898
 

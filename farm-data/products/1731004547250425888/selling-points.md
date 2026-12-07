@@ -1,4 +1,4 @@
-# Selling points — 9x7 Glueless Synthetic C-Part Layered Wig, Wear and Go Lace Front Straight Wig Pre Plucked Pre Cut T
+# Selling points — 9x7 Glueless Synthetic C‑Part Layered Wig, Wear and Go Lace Front Straight Wig Pre Plucked Pre Cut Tiny Knots#blackfriday
 
 Listing ID: 1731004547250425888
 

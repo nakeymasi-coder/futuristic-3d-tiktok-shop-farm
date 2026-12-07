@@ -1,4 +1,4 @@
-# Selling points — 2-Piece Facial Wash & Self Care Set - Cleansing Mousse, Turmeric Kojic Acid Bar Soap Double Cleanser
+# Selling points — 2-Piece Facial Wash & Self Care Set - Cleansing Mousse, Turmeric Kojic Acid Bar Soap Double Cleanser with Vitamin B5, Moisturizing Skin Products for Hydration,thanksgiving,christmas wishlist
 
 Listing ID: 1730074237257814553
 

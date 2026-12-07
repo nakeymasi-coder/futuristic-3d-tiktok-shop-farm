@@ -1,4 +1,4 @@
-# Selling points — Nontoxic Beauty 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar So
+# Selling points — Nontoxic Beauty 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Summer Daily Cleanser for All Skin Types, Brightening, Hydrating, Acne Clearing, Gifts for Women, Self Care Item
 
 Listing ID: 1731296282492572452
 

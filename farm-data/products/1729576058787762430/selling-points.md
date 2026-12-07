@@ -1,4 +1,4 @@
-# Selling points — SHOWITTY Outlets Women's High Waisted 3 Pack Leggings with Pockets – Soft Plus Size Yoga Pants for T
+# Selling points — SHOWITTY Outlets Women's High Waisted 3 Pack Leggings with Pockets – Soft Plus Size Yoga Pants for Travel, Workout & Everyday Wear #tiktokshopsummersale
 
 Listing ID: 1729576058787762430
 

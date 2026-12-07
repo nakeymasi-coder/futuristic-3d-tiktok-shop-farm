@@ -701,12 +701,12 @@
       "model": "",
       "mode": "",
       "account": "@glamorousgrammyglowup",
-      "headline": "STOPPED at Step 10 (Checks — Mila (QC owner)) — Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
-      "state": "STOPPED",
+      "headline": "BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mila's verdict — waiting on her check (her verdict covers only the exact build files she was handed)",
+      "state": "BLOCKED",
       "open_step": 10,
       "open_step_name": "Checks — Mila (QC owner)",
-      "needs": "sent back to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
-      "owner": "Video Agent",
+      "needs": "Mila — needs: Mila (an AI agent that can watch the video frame by frame and hear the audio)",
+      "owner": "Mila",
       "steps": [
         {
           "n": 1,
@@ -768,14 +768,14 @@
           "n": 9,
           "name": "Build",
           "state": "CLEARED",
-          "reason": "build file(s) on file and measured: C01.mp4, C02.mp4, C03.mp4, C04.mp4",
+          "reason": "build file(s) on file and measured: C01.mp4, C02.mp4, C03.mp4, C04.mp4, FINAL.mp4",
           "agent": "Indigo (build)"
         },
         {
           "n": 10,
           "name": "Checks — Mila (QC owner)",
-          "state": "INVALID",
-          "reason": "Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+          "state": "WAITING",
+          "reason": "new build since Mila's verdict — waiting on her check (her verdict covers only the exact build files she was handed)",
           "agent": "Mila (QC)"
         },
         {
@@ -786,7 +786,7 @@
           "agent": "Glam (lifts the freeze)"
         }
       ],
-      "review_status": "Failed Mila's check — sent back to be rebuilt",
+      "review_status": "Not ready — waiting on Mila's check",
       "watch_links": [
         {
           "file": "C01.mp4",
@@ -802,6 +802,10 @@
         },
         {
           "file": "C04.mp4",
+          "url": ""
+        },
+        {
+          "file": "FINAL.mp4",
           "url": ""
         }
       ],
@@ -1193,20 +1197,57 @@
           ],
           "output": "expected: steps/step9-builds/",
           "result": "sent back"
+        },
+        {
+          "at": "2026-12-07 05:11",
+          "from": "Video Agent",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "cf336c3231934dd94751060470053e27d1ff7741fae3dd02e5aa1bb36fb538b5"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "3914e1b45e0b210b61059a54aa03b671e70bb6132575921e754dadd72e9d18b1"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "7b4264a40fc0e7d0b22a0dafaf2dec743fbae69a678d7fadd8767f86bc90b7fb"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "1c5b81ae803a8b7762d5ea4062669c4938876e98ff9ed655757647fced1cb238"
+            },
+            {
+              "file": "steps/step9-builds/FINAL.mp4",
+              "sha256": "fe89750d927f1aa632a6212899145f5c5ad7a1a5dd8aaa436aa4a37daf475e34"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "steps/step9-builds/FINAL.mp4 (sha256 fe89750d927f1aa6…)",
+          "result": "waiting on Mila"
         }
       ],
       "open_job": {
-        "step": 9,
-        "agent": "Video Agent",
-        "job_file": "steps/step9-builds/JOB.md",
-        "job": "Build the video in Video Express with the Realistic Consistent Character workflow from the package and the approved model photo. The AI clips never show the product; the real listing photo goes in only as the 1-2 second clean close-up. Every clip is 8 seconds flat; the runner measures each build before Mila sees it. Submit EVERY build, good or bad; the builder never checks her own work.",
+        "step": 10,
+        "agent": "Mila",
+        "job_file": "steps/step10-qc/JOB.md",
+        "job": "Check every build in the QC handoff folder frame by frame, bottle first, then the lines word for word against the approved script, using your scorecard. Sign your verdict with runner.py mila-sign (PASS or FAIL, covering the exact build files) and drop it in the Glam Claude Handoff folder; only a signed verdict counts. Your PASS covers only the exact builds you were handed.",
         "needs": [
-          "Video Express in the farm's browser (kept signed in) to build the video"
+          "Mila (an AI agent that can watch the video frame by frame and hear the audio)"
         ],
-        "since": "2026-11-26 15:41",
-        "sent_back": [
-          "Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance"
-        ]
+        "since": "2026-12-07 05:11",
+        "sent_back": []
       }
     }
   ]

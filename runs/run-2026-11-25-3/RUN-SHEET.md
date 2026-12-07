@@ -85,3 +85,6 @@ in steps/step10-qc/ → Step 10 · Step 11 is freeze-locked, always.
 - [2026-11-26 15:41] CHAIN: Mila → Video Agent (Step 9) — sent back
 - [2026-12-07 05:11] BLOCKED report on Step 9 cleared (Video Agent handed in) — was: Video Agent: time cap reached: claimed at 2026-11-26 14:45, 5-minute cap, nothing handed in
 - [2026-12-07 05:11] CLAIM: Step 9 by Video Agent (muse_indigo-hq-farm-watch-2000) — 10-minute cap
+- [2026-12-07 05:11] SUBMIT: Step 9 by Video Agent — FINAL.mp4
+- [2026-12-07 05:11] Step 9→10: QC handoff copied EVERY build (6 file(s)) + script + listing photo to farm-qc-handoff/run-2026-11-25-3/.
+- [2026-12-07 05:11] CHAIN: Video Agent → Mila (Step 10) — waiting on Mila

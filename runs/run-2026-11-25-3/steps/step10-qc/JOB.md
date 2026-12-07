@@ -1,5 +1,5 @@
 # JOB — Step 10: Mila
-Run: run-2026-11-25-3 · rules version 2026-11-26a · opened 2026-11-26 15:29 · posting freeze ON
+Run: run-2026-11-25-3 · rules version 2026-11-26a · opened 2026-12-07 05:11 · posting freeze ON
 
 ## 🔒 HARD RULE: Products only from TikTok Shop Streamer Desktop
 Anything about Glam's products (the showcase, best sellers, stock, listing photos and product sales) comes ONLY from TikTok Shop Streamer Desktop / LIVE Manager, because her regular TikTok can't show those. The one exception is a product's listing photos, which may also come from the product's public TikTok Shop listing page (the shop.tiktok.com product page for that listing ID, no sign-in needed). Her regular TikTok is allowed for trends and general video views. If Streamer Desktop needs a sign-in, the job reports BLOCKED and Glam signs in herself.
@@ -19,6 +19,7 @@ Check every build in the QC handoff folder frame by frame, bottle first, then th
 - steps/step9-builds/C02.mp4  (sha256 3914e1b45e0b210b…)
 - steps/step9-builds/C03.mp4  (sha256 7b4264a40fc0e7d0…)
 - steps/step9-builds/C04.mp4  (sha256 1c5b81ae803a8b77…)
+- steps/step9-builds/FINAL.mp4  (sha256 fe89750d927f1aa6…)
 - steps/step6-script/script.md  (sha256 600867d52cb3edd6…)
 - steps/step4-photo/00.jpg  (sha256 470dccbf175a57f5…)
 

@@ -19,7 +19,7 @@ in steps/step10-qc/ → Step 10 · Step 11 is freeze-locked, always.
 <!-- DERIVED-STATUS:BEGIN -->
 ```
 RUN run-2026-11-25-3 — Turmeric + Honey Body Oil - Plant-Based Body Care Massage Oil, Gentle Hydrating Moisture-Booster, 7-Day Turmeric Aid, Nourishing Antioxidant Self Care Product, Winter Warmth for Adults, All Skin Types, 200ml · (model at Step 7) · (mode open) · @glamorousgrammyglowup
-Status derived from evidence on disk at 2026-12-07 05:12 — never set by hand.
+Status derived from evidence on disk at 2026-12-07 11:02 — never set by hand.
 
   Step 1  Start Run                    CLEARED  run created; config recorded from operator input
   Step 2  Scout                        CLEARED  scout findings + story sentence on file (smart story check passed)

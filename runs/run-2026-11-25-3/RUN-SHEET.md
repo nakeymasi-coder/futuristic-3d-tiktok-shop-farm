@@ -88,3 +88,5 @@ in steps/step10-qc/ → Step 10 · Step 11 is freeze-locked, always.
 - [2026-12-07 05:11] SUBMIT: Step 9 by Video Agent — FINAL.mp4
 - [2026-12-07 05:11] Step 9→10: QC handoff copied EVERY build (6 file(s)) + script + listing photo to farm-qc-handoff/run-2026-11-25-3/.
 - [2026-12-07 05:11] CHAIN: Video Agent → Mila (Step 10) — waiting on Mila
+- [2026-12-07 05:11] Step 9→10: QC handoff copied EVERY build (6 file(s)) + script + listing photo to farm-qc-handoff/run-2026-11-25-3/.
+- [2026-12-07 05:11] CHAIN: no agent hand-in → Mila (Step 10) — waiting on Mila

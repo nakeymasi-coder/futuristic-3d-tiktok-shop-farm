@@ -15,10 +15,10 @@ Glam's rule, in her words: "they should hand off automatically to the next agent
 Check every build in the QC handoff folder frame by frame, bottle first, then the lines word for word against the approved script, using your scorecard. Sign your verdict with runner.py mila-sign (PASS or FAIL, covering the exact build files) and drop it in the Glam Claude Handoff folder; only a signed verdict counts. Your PASS covers only the exact builds you were handed.
 
 ## Read these (exact files)
-- steps/step9-builds/C01.mp4  (sha256 cf336c3231934dd9…)
-- steps/step9-builds/C02.mp4  (sha256 3914e1b45e0b210b…)
-- steps/step9-builds/C03.mp4  (sha256 7b4264a40fc0e7d0…)
-- steps/step9-builds/C04.mp4  (sha256 1c5b81ae803a8b77…)
+- steps/step9-builds/C01.mp4  (sha256 4c3c16f7826bafc1…)
+- steps/step9-builds/C02.mp4  (sha256 40d321d4d9e3bccc…)
+- steps/step9-builds/C03.mp4  (sha256 9d68da62d32858d1…)
+- steps/step9-builds/C04.mp4  (sha256 9ccd2714617ff157…)
 - steps/step9-builds/FINAL.mp4  (sha256 fe89750d927f1aa6…)
 - steps/step6-script/script.md  (sha256 600867d52cb3edd6…)
 - steps/step4-photo/00.jpg  (sha256 470dccbf175a57f5…)

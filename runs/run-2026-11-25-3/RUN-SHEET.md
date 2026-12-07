@@ -83,3 +83,5 @@ in steps/step10-qc/ → Step 10 · Step 11 is freeze-locked, always.
 - [2026-11-26 15:29] CHAIN: Mila → Mila (Step 10) — waiting on Mila
 - [2026-11-26 15:29] SUBMIT: Step 10 by Mila — mila-verdict.md
 - [2026-11-26 15:41] CHAIN: Mila → Video Agent (Step 9) — sent back
+- [2026-12-07 05:11] BLOCKED report on Step 9 cleared (Video Agent handed in) — was: Video Agent: time cap reached: claimed at 2026-11-26 14:45, 5-minute cap, nothing handed in
+- [2026-12-07 05:11] CLAIM: Step 9 by Video Agent (muse_indigo-hq-farm-watch-2000) — 10-minute cap

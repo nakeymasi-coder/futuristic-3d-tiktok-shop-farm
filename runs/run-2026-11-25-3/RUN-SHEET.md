@@ -17,7 +17,24 @@ package passing lint → Step 8 · build files → Step 9 · Mila's PASS verdict
 in steps/step10-qc/ → Step 10 · Step 11 is freeze-locked, always.
 
 <!-- DERIVED-STATUS:BEGIN -->
-(not derived yet — run: python3 ~/workspace/farm-runner/runner.py status run-2026-11-25-3)
+```
+RUN run-2026-11-25-3 — Turmeric + Honey Body Oil - Plant-Based Body Care Massage Oil, Gentle Hydrating Moisture-Booster, 7-Day Turmeric Aid, Nourishing Antioxidant Self Care Product, Winter Warmth for Adults, All Skin Types, 200ml · (model at Step 7) · (mode open) · @glamorousgrammyglowup
+Status derived from evidence on disk at 2026-12-07 05:12 — never set by hand.
+
+  Step 1  Start Run                    CLEARED  run created; config recorded from operator input
+  Step 2  Scout                        CLEARED  scout findings + story sentence on file (smart story check passed)
+  Step 3  Pick                         CLEARED  pick recorded: Turmeric + Honey Body Oil - Plant-Based Body Care Massage Oil, Gentle Hydrating Moisture-Booster, 7-Day Turmeric Aid, Nourishing Antioxidant Self Care Product, Winter Warmth for Adults, All Skin Types, 200ml
+  Step 4  Product Photo                CLEARED  listing photo attached: 00.jpg
+  Step 5  Photo Match Check            CLEARED  photo MATCH recorded by Photo Match checker (grabber: TikTok Shop Agent) against the listing's own image
+  Step 6  Script                       CLEARED  script on file, passing the script check, and Mila's signed approval on file
+  Step 7  Styled Image                 CLEARED  model photo on file (casting-pick-run-2026-11-25-3.jpg) and Mila's approval recorded
+  Step 8  Package                      CLEARED  package on file and passing lint (references-only, no drawn product)
+  Step 9  Build                        CLEARED  build file(s) on file and measured: C01.mp4, C02.mp4, C03.mp4, C04.mp4, FINAL.mp4
+  Step 10 Checks — Mila (QC owner)     WAITING  new build since Mila's verdict — waiting on her check (her verdict covers only the exact build files she was handed)
+  Step 11 Caption & Post               FROZEN   posting freeze is ON — the runner has no posting action; Step 11 never clears here
+
+HEADLINE: BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mila's verdict — waiting on her check (her verdict covers only the exact build files she was handed)
+```
 <!-- DERIVED-STATUS:END -->
 
 ## GATE LOG (appended by the runner only — never hand-edited)

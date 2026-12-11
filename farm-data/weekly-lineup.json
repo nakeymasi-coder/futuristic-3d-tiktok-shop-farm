@@ -213,7 +213,7 @@
       "in_stock": true,
       "staple": false,
       "photo_file": "",
-      "photo_status": "BLOCKED — image link not captured yet: public TikTok Shop listing page https://shop.tiktok.com/us/pdp/product/1732063572388712455 presented a Security Check page (bot/security check) in the live browser on Dec 11, 2026 12:57 AM EST; stopped without solving it, no sign-in attempted, no saved image_urls. Retry next run.",
+      "photo_status": "BLOCKED — no product-only image: all 10 listing gallery images captured Dec 11, 2026 from the public TikTok Shop listing page show a person (shows_person true); image links saved in farm-data/showcase-products.json, no product-only image to save.",
       "selling_points": [
         "Plus size wearable blanket hoodie for women and men, as listed",
         "Cozy fleece nightgown loungewear, as listed",

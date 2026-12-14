@@ -1,32 +1,32 @@
 {
-  "week_of": "2026-12-07",
-  "built_at": "2026-12-07 08:45 AM America/Indiana/Indianapolis",
-  "basis": "Non-staple picks ranked by evidence in this order: (a) scorecard.json — no sales evidence: every sales field is blank, so no product can be ranked by sales. (b) past farm runs — run-2026-11-25-2's pick Bask and Lather Scalp Stimulator Oil (listing 1729385609961706380) is in the showcase and in stock; run-2026-11-25-3 was a turmeric staple rebuild; run-2026-11-24-1 was a mock test pick, not eligible. (c) Scout trend findings (Nov 25) plus posted-video views — e.l.f. Power Grip Primer 593 views (primer trend), glueless wig 423 views (glueless wig trend), blanket hoodie 269 views, peptide serum duo 123 views, leggings 80 views, ice roller & jade gua sha 78 views. Evidence ran out after these 7; gold gel eye masks (68 views) and shower caddy (56 views) are next in line. The saved showcase list carries no sold counts — none are invented here.",
+  "week_of": "2026-12-14",
+  "built_at": "2026-12-14 08:45 AM America/Indiana/Indianapolis",
+  "basis": "Non-staple picks ranked by evidence in this order: (a) scorecard.json — no sales evidence: every sales field is blank, so no product can be ranked by sales. (b) past farm runs — run-2026-11-25-2's pick Bask and Lather Scalp Stimulator Oil (listing 1729385609961706380) is in the saved showcase and in stock; run-2026-11-25-3 was a turmeric staple rebuild; run-2026-11-24-1 was a mock test pick, not eligible. (c) Scout trend findings (Nov 25) plus posted-video views — e.l.f. Power Grip Primer 593 views, glueless wig 423 views, peptide serum duo 123 views, leggings 80 views, ice roller & jade gua sha 78 views, gold gel eye masks 68 views. Last week's blanket hoodie (269 views) dropped: the saved showcase (generated 2026-12-13 08:48 EST, 249 products) now shows it out of stock, so gold gel eye masks — next in line — take the 7th non-staple slot. Evidence ran out after these 7; shower caddy (56 views) is next in line. The saved showcase list carries no sold counts — none are invented here.",
   "products": [
     {
-      "name": "Nontoxic Beauty 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Summer Daily Cleanser for All Skin Types, Brightening, Hydrating, Acne Clearing, Gifts for Women, Self Care Item",
+      "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
       "listing_id": "1731296282492572452",
       "in_stock": true,
       "staple": true,
       "photo_file": "farm-data/products/1731296282492572452/",
       "photo_status": "saved",
       "selling_points": [
-        "2-piece facial cleanser duo: kojic acid mousse and turmeric bar soap, as listed",
-        "Gift-ready set, as listed",
+        "Women's 2-piece turmeric facial cleanser duo: kojic acid mousse and turmeric bar soap, as listed",
+        "Gift-ready duo, alcohol free, as listed",
         "Facial cleanser set for daily face care"
       ]
     },
     {
-      "name": "2-Piece Facial Wash & Self Care Set - Cleansing Mousse, Turmeric Kojic Acid Bar Soap Double Cleanser with Vitamin B5, Moisturizing Skin Products for Hydration,thanksgiving,christmas wishlist",
+      "name": "2-Piece Skincare Bundle Set, Facial Wash & Self Care Beauty Set - Cleansing Mousse, Turmeric Kojic Acid Bar Soap Double Cleanser with Vitamin B5, Self Care Products to Moisturize, Hydrate Skin, Thanksgiving Christmas Wishlist",
       "listing_id": "1730074237257814553",
       "in_stock": true,
       "staple": true,
       "photo_file": "farm-data/products/1730074237257814553/",
       "photo_status": "saved",
       "selling_points": [
-        "2-piece facial wash and self care set, as listed",
+        "2-piece skincare bundle set: facial wash and self care beauty set, as listed",
         "Cleansing mousse plus turmeric kojic acid bar soap",
-        "Double cleanser set, as listed"
+        "Double cleanser with vitamin B5, as listed"
       ]
     },
     {
@@ -208,19 +208,6 @@
       ]
     },
     {
-      "name": "Plus Size Wearable Blanket Hoodie for Women and Men, Cozy Fleece Nightgown Loungewear Womenswear with Animal Print, Hooded Sweatshirt Blanket for Home Lounging and Chilly Nights, Great Christmas Gift",
-      "listing_id": "1732063572388712455",
-      "in_stock": true,
-      "staple": false,
-      "photo_file": "",
-      "photo_status": "BLOCKED — no product-only image: all 10 listing gallery images captured Dec 11, 2026 from the public TikTok Shop listing page show a person (shows_person true); image links saved in farm-data/showcase-products.json, no product-only image to save. Re-checked Dec 14, 2026 3:57 AM EST: saved image_urls still 10/10 shows_person true, no product-only image to download.",
-      "selling_points": [
-        "Plus size wearable blanket hoodie for women and men, as listed",
-        "Cozy fleece nightgown loungewear, as listed",
-        "Wearable blanket hoodie, as listed"
-      ]
-    },
-    {
       "name": "EQQUALBERRY NAD+ Longevity Ritual: Peptide Boosting Serum & Cream Duo | Advanced Anti-Aging & Cellular Skin Repair | Firming & Lifting for Face, Neck & Body",
       "listing_id": "1732312950897611691",
       "in_stock": true,
@@ -257,6 +244,19 @@
         "Ice roller and jade gua sha set, as listed",
         "Facial care tools for at-home facial, as listed",
         "Skincare gift set for women, as listed"
+      ]
+    },
+    {
+      "name": "[Auction Exclusive] Maskiss 24K Gold Collagen Gel Eye Mask, 25 Pairs Auction Exclusive Daily Moisturizing Hydrating Treatment Patches for Smooth Under-Eye Skin",
+      "listing_id": "1732692213428556636",
+      "in_stock": true,
+      "staple": false,
+      "photo_file": "farm-data/products/1732692213428556636/",
+      "photo_status": "saved",
+      "selling_points": [
+        "25 pairs of gel eye masks, as listed",
+        "24K gold collagen gel eye masks, as listed",
+        "Daily eye masks, as listed"
       ]
     }
   ]

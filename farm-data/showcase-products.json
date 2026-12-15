@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13 08:48 EST",
+  "generated_at": "2026-12-15 08:57 EST",
   "source": "TikTok Shop Streamer Desktop showcase",
   "account": "@glamorousgrammyglowup",
-  "complete": false,
+  "complete": true,
   "count": 249,
-  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial refresh 2026-12-13: pages 1-5 of 13 (100 products) refreshed live within the 5-minute cap; showcase total shown as 249. Remaining products carried from the 2026-12-11 complete sweep to avoid truncating the saved list; previously captured image_urls preserved by listing_id. No new image_urls captured this run (not readily visible in list view).",
+  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Full sweep 2026-12-15: pages 1-13, showcase total shown as 249. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
   "products": [
     {
       "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
@@ -48,7 +48,7 @@
     },
     {
       "name": "9x7 Glueless Synthetic C‑Part Layered Wig, Wear and Go Lace Front Straight Wig Pre Plucked Pre Cut Tiny Knots#blackfriday",
-      "price": "$48.14",
+      "price": "$47.90",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731004547250425888",
@@ -97,7 +97,7 @@
     },
     {
       "name": "EQQUALBERRY NAD+ Longevity Ritual: Peptide Boosting Serum & Cream Duo | Advanced Anti-Aging & Cellular Skin Repair | Firming & Lifting for Face, Neck & Body",
-      "price": "$29.98",
+      "price": "$29.83",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732312950897611691",
@@ -105,7 +105,7 @@
     },
     {
       "name": "BLUNIQUE Waffle Texture Electric Heated Blanket, Fast Heating Flannel and Sherpa Blanket with 6 Heat Levels, 1–10Hour Auto Shut-Off, ETL Certified, Machine Washable, Christmas Gift for Women and Mom Wearable Heated Blanket Home",
-      "price": "$37.89",
+      "price": "$40.74",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731940456536248990",
@@ -121,7 +121,7 @@
     },
     {
       "name": "Bear Hot Pot Electric, 2L Multifunctional Portable Cooking Pot, 1000W Rapid Noodles Electric, Non-Stick Frying Pans for Steak, Egg, Ramen, Oatmeal With Dual Power Adjustment",
-      "price": "$31.58",
+      "price": "$31.42",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732465704566493250",
@@ -129,7 +129,7 @@
     },
     {
       "name": "Decorative Pad Set Cushion Covers, 4-Piece 18x18 in, Suitable for Sofa Beds, Living Rooms, Country-Style Interiors",
-      "price": "$13.29",
+      "price": "$13.22",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732685123363246600",
@@ -169,7 +169,7 @@
     },
     {
       "name": " 3/6-Pack Life-Changing Rustproof Shower Caddy, Effortless No-Drill Wall Shelves with Soap Holder, End Bathroom Clutter for Good, Multi-use Kitchen & Home Storage",
-      "price": "$17.98",
+      "price": "$17.89",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732352348508099288",
@@ -177,7 +177,7 @@
     },
     {
       "name": "Ktaxon 1.8L Glass Electric Kettle Water Heater - 1200W Power, 120V 50-60Hz, 304 Steel Heating, 7 LED Lights, Auto Shut-Off, Boil-Dry Protection, 360° Easy Docking Kitchen Countertop Tea & Coffee Pot (Walmart Same Item),thanksgiving hosting ideas",
-      "price": "$22.79",
+      "price": "$22.68",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732154136758554635",
@@ -224,7 +224,7 @@
       "name": "Women's Christmas Pajama Set, Collared Button Down Long Sleeve Top & Drawstring Ruffle Hem Pants, Candy Cane Santa Bow Print PJs, Cozy Holiday Loungewear",
       "price": "$27.89",
       "sold": "",
-      "in_stock": true,
+      "in_stock": false,
       "listing_id": "1732721955131658258",
       "image_urls": []
     },
@@ -287,14 +287,14 @@
     },
     {
       "name": "COOTRY Women's Plus Size 2-Piece Striped Longsleeve Sleepwear & Loungewear Set - Relaxed-Fit Top, Below-Ankle Pants, Machine Washable for Fall Winter (1XL-6XL) | Plus Size Women's Clothing, Pajama Sets,thanksgiving outfits,christmas wishlist inspo",
-      "price": "$28.70",
+      "price": "$28.56",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732453017045406337",
       "image_urls": []
     },
     {
-      "name": "Women's Winter Cotton-Blend Fleece-Lined Drawstring Joggers - 3-Piece Streetwear Solid Sweatpants Set, Comfy Stylish Drawstring Workout Pants for Cold-Weather Activities, Drawstring Workout Pant,christmas",
+      "name": "Women's Winter Cotton-Blend Fleece-Lined Drawstring Joggers - 3-Piece Streetwear Sweatpants Set, Stylish Sweatpants, Drawstring Workout Pant, Pants for Cold Weather, Casual Wear for Cold-Weather Activities, Christmas",
       "price": "$22.99",
       "sold": "",
       "in_stock": true,
@@ -311,14 +311,14 @@
     },
     {
       "name": "Luoika Women's Extra Wide Calf Slouchy Knee High Boots, Wide Width Knee-High Boots Side Zipper Winter Fall Tall Boots.",
-      "price": "$63.99",
+      "price": "$63.67",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731361489753707433",
       "image_urls": []
     },
     {
-      "name": "SPZTJK Countertop Deep Fryer Cooker - 1500W (1500-1599W), 3L (3-4.99L) Large Capacity, Adjustable Temp Control, Oil Drain, Removable Basket, Lid with Viewing Window, Ideal for Fried Chicken & Shrimp, Home Use Kitchen Appliances",
+      "name": "SPZTJK Countertop Deep Fryer Cooker, 1500W Power, 3L Family Size, Control Panel with Adjustable Temp Control, Oil Drain, Removable Basket, Lid with Viewing Window, Ideal to Fry Chicken & Shrimp, Home Kitchen Appliance",
       "price": "$49.98",
       "sold": "",
       "in_stock": true,
@@ -327,7 +327,7 @@
     },
     {
       "name": "YAGUD Handrail Walking Treadmill – Quiet Home Running Machine with Dual Shock Absorption, 330 lbs Weight Capacity Wide Belt & Compact Design for Easy Mobility SpringStatements",
-      "price": "$93.09",
+      "price": "$93.38",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731103013698703655",
@@ -335,7 +335,7 @@
     },
     {
       "name": "Snullo Men's Regular Fit Waterproof Heated Coat - Long Sleeve Fashion Zip Top, Included Battery Pack, 9 Heating Zones, Independent Switch, 3 Adjustable Heat Levels, for Outdoor Work, Christmas Gifts for Dad,christmas gift ideas",
-      "price": "$41.51",
+      "price": "$41.30",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729639377700950156",
@@ -343,7 +343,7 @@
     },
     {
       "name": "1/2/3/4/5/6PCS Women Jelly Bras Wirefree Full Coverage No Underwire Everyday Bras Comfortable Wireless Padded Tshirt Bra",
-      "price": "$11.99",
+      "price": "$11.93",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732380211790713513",
@@ -359,7 +359,7 @@
     },
     {
       "name": "Luoika Women's Extra Wide Calf Knee High Boots Model 413 Wide Fit Winter Tall Boots Black Sizes 7W-13W Comfortable & Versatile",
-      "price": "$66.99",
+      "price": "$61.63",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731510192454800297",
@@ -375,7 +375,7 @@
     },
     {
       "name": "[Auction Exclusive] Maskiss 24K Gold Collagen Gel Eye Mask, 25 Pairs Auction Exclusive Daily Moisturizing Hydrating Treatment Patches for Smooth Under-Eye Skin",
-      "price": "$13.29",
+      "price": "$13.22",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732692213428556636",
@@ -383,7 +383,7 @@
     },
     {
       "name": "Homemate Heated Electric Blanket - Flannel Sherpa, 10 Levels, 1/2/4/6/8H Auto-Off Timer, Over-Heat Protection, NTC Technology, ETL Certified, Durable, Eco-Friendly, Energy Efficient - Bedroom Household Item,friendsgiving hosting ideas",
-      "price": "$29.98",
+      "price": "$29.83",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730469330474144146",
@@ -391,7 +391,7 @@
     },
     {
       "name": "PKBD Electric Heated Blanket Appliance - Faux Fur Flannel, Full Body Coverage, 9 Heat Levels, 1h/9h Auto Shutoff, Durable, Cozy Home Style, Machine Washable, LED Display, Winter Gift for Home/Office",
-      "price": "$49.99",
+      "price": "$55.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731760112386281641",
@@ -407,7 +407,7 @@
     },
     {
       "name": "Yaheetech 2Pcs Pre-Lit Outdoor Christmas Trees with Warm White LEDs Each, Battery Operated with Timer, Pinecones, Berries & Eucalyptus Leaves, Metal Stakes for Lawn, Porch & Planter Decor",
-      "price": "$31.99",
+      "price": "$69.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732593546125939011",
@@ -423,7 +423,7 @@
     },
     {
       "name": "SCUSTY Women Fall Winter Blend Camel Mid-Long Coat Notch Double-Breasted Lapel Jacket Outwear SohoChic",
-      "price": "$43.59",
+      "price": "$46.31",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729610943386980595",
@@ -446,8 +446,8 @@
       "image_urls": []
     },
     {
-      "name": "ALEADER Women's Classic Waterproof Down Snow Boots - Soft, Lace-Up Buckle Footwear, Warm Insulated Non-Slip Mid-Calf Outdoor Boots for Cold, Snowy Weather,christmas wishlist inspo",
-      "price": "$56.85",
+      "name": "ALEADER Women's Classic Waterproof Down Snow Boots, Soft Lace-Up Buckle Footwear, Warm Insulated Non-Slip Mid-Calf Outdoor Boots for Cold Snowy Weather, Women Gifts Christmas Wishlist Inspo",
+      "price": "$56.56",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729579932037452568",
@@ -455,7 +455,7 @@
     },
     {
       "name": "10 Ft Halloween Inflatables Outdoor Decorations，Halloween Inflatable Carriage with Build-in LEDs Halloween Blow Up for Yard, Halloween Party Decoration Halloween Decor Outside",
-      "price": "$39.99",
+      "price": "$36.79",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731990071853617159",
@@ -495,7 +495,7 @@
     },
     {
       "name": "Women's Winter Thickened Down Jacket Warm Long Puffer Coat Fleece Lined Parka Outerwear with Faux Fur Hood Tops Womenswear Long Sleeve",
-      "price": "$37.99",
+      "price": "$39.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732547837030667258",
@@ -592,7 +592,7 @@
     },
     {
       "name": "Women's Plus-Size Warm Fleece-Lined Low-Top Sneakers, Lowtop Casual Sneakers, Casual Lifestyle Sneakers, Casual Shoes for Fall & Winter, Comfortable for Indoor and Outdoor Wear, Winter Shoes",
-      "price": "$16.61",
+      "price": "$13.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731606094029557804",
@@ -623,7 +623,7 @@
       "image_urls": []
     },
     {
-      "name": "Gia Women's 2-Piece Athletic Hooded Sweatsuit Set, Cozy Soft Reversible Adjustable Lightweight Loose-Fit Plus Size Oversized Hoodie & Jogger Lounge Outfit, Fall Casual Travel Airport Wear, Jogging Sets for Women, Women Sweatsuit Sets",
+      "name": "Gia Women's 2-Piece Athletic Hooded Sweatsuit Set, Cozy Soft Reversible Adjustable Lightweight Loose-Fit Plus Size Oversized Hoodie & Jogger Lounge Outfit, Fall Casual Travel Airport Wear, women sweatsuit sets",
       "price": "$9.88",
       "sold": "",
       "in_stock": true,
@@ -709,7 +709,7 @@
     },
     {
       "name": "Sweetcrispy Closet Storage Cabinet - Stable Solid-Color Wood Cupboard with 4-Section Clever Storage, Large Compartment, Metal Handles, Premium Craftsmanship, Quick Setup, 40min Assembly Required, for Clothing, CDs, Books in Living Room, Hallways",
-      "price": "$145.33",
+      "price": "$133.70",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732280093950709773",
@@ -717,7 +717,7 @@
     },
     {
       "name": "Sweetcrispy S-Shoe Rack Organizer - 6/8-Tier, 24/32-Capacity, Sturdy Metal Frame, Black & White Plastic Panels, Side Hooks, Waterproof, Durable Reinforced, Easy Installation, Storage Organization, House Organizers, Apartment Accessories, for Entryways",
-      "price": "$28.82",
+      "price": "$28.68",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732119184214102029",
@@ -757,7 +757,7 @@
     },
     {
       "name": "Portable Cordless Digital Multimode Kitchen Blender - ABS, Smart LED Display, Leak-proof Carry, 7.4V, Meal Prep Tool, 7.4V, Busy Mornings, Travel-ready Blend, Daily Smoothies, Protein Shakes, Diet-Friendly for Healthy Lifestyle",
-      "price": "$15.99",
+      "price": "$16.41",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731608384732828000",
@@ -923,7 +923,7 @@
     },
     {
       "name": "HopHorse Unisex Vibratory Plate Machine - Quiet Motor Sturdy Compact Home Exercise Equipment for Calm Use, 180 Speed Control Vibration Trainers, 330 lbs Capacity, Remote, LED Display, 5 Modes, Vertical Stepper, Muscle Building Gear, TikTok Viral Tool",
-      "price": "$52.99",
+      "price": "$45.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730146517942505998",
@@ -1032,7 +1032,7 @@
     },
     {
       "name": "Kind Patches, 30-Day Berberine Patches, Berberine, Support Metabolism, Cinnamon Extract, 1 Month Supply",
-      "price": "$13.09",
+      "price": "$13.02",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731799533722243629",
@@ -1040,7 +1040,7 @@
     },
     {
       "name": "HSIA Enchante Full Coverage Floral Lace Unlined Plus Size Mesh Cup Comfort Non-padded Underwire Minimizer Bra",
-      "price": "$21.87",
+      "price": "$21.77",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729775880291586246",
@@ -1088,7 +1088,7 @@
     },
     {
       "name": "HSIA Cool Cardi Comfort Bra Plus Size Underwire Non-padded Ice Silk Bra Smoothing Wide Strap Full Coverage Summer Bra for Big Busted Women Unlined Minimizer BraT-shirt Bra Cooling Bra",
-      "price": "$27.34",
+      "price": "$27.21",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731609735633277126",
@@ -1128,7 +1128,7 @@
     },
     {
       "name": "Ogee Beyond Clean Lip Gloss - Plumping Hydrating Gloss with Resurrection Leaf Extract & Ceramides for Natural Radiant Lips 5 ML",
-      "price": "$21.28",
+      "price": "$21.18",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731862571184590852",
@@ -1136,7 +1136,7 @@
     },
     {
       "name": "Natural Sant - 2 Onion, Rosemary and Biotin sets + Onionvital Serum KIT + FREE SCALP MASSAGER",
-      "price": "$48.75",
+      "price": "$48.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731105422714704239",
@@ -1168,7 +1168,7 @@
     },
     {
       "name": "Gro & Glow Liquid Vitamins for Hair, Nails & Skin- With Biotin, Collagen and MSM",
-      "price": "$20.93",
+      "price": "$22.14",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731537353647100812",
@@ -1221,7 +1221,7 @@
     },
     {
       "name": "BASK & LATHER Scalp Stimulator & Hair Elixir Bundle – Rosemary Mint Scalp Oil + Jamaican Black Castor Oil for Length Retention",
-      "price": "$28.45",
+      "price": "$28.59",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729421238780072844",
@@ -1253,7 +1253,7 @@
     },
     {
       "name": "FallSweet Padded Push Up Lace Bras for Women Underwire Bras Comfort Floral",
-      "price": "$22.18",
+      "price": "$22.29",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729442100529173286",
@@ -1261,7 +1261,7 @@
     },
     {
       "name": "Aloe & Honey Anti-Breakage Deep Conditioner Haircare Hydrating Moisturizing Conditioning Hair Mask Moisturize Oil",
-      "price": "$14.62",
+      "price": "$14.69",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729399273653703564",
@@ -1332,7 +1332,7 @@
       "image_urls": []
     },
     {
-      "name": "INIA GLOW Wireless Red Light Face & Neck & Chest Mask Bundle – 630nm & 850nm Red Light Therapy Mask Devices | Skincare Set for Lifting, Firming & Radiant Glow at Home, Rechargeable & Portable with 2-Year Warranty, Christmas gift for her, New Year Gift",
+      "name": "INIA GLOW Wireless LED Face Mask, 2-Year Warranty, Portable and Rechargeable for LED Facial Mask Skincare at Home and Travel, The Ultimate Gift Choice for this Season, Christmas gift for her, New Year Gift",
       "price": "$93.61",
       "sold": "",
       "in_stock": true,
@@ -1348,7 +1348,7 @@
       "image_urls": []
     },
     {
-      "name": "4PCS Turmeric Daily Skin Care Kit - 100g Acne Cleansing Turmeric Bar Soap, 90g Body Wash, 100ml Essential Oil, 30ml Soap Saver, Blemish Relief Face Care Products, Bath Must Haves for Men & Women",
+      "name": "4PCS Turmeric Daily Skin Care Kit - 100g Acne Cleansing Turmeric Bar Soap, 90g Acne Treatment Body Wash & Cleansers, 100ml Essential Oil, 30ml Soap Saver, Blemish Relief Cleanser, Daily Care Skincare Products, Bath Must Haves for Men & Women",
       "price": "$15.30",
       "sold": "",
       "in_stock": true,
@@ -1386,7 +1386,7 @@
     },
     {
       "name": "Micro Ingredients Oil of Oregano Family 3 Pack",
-      "price": "$56.95",
+      "price": "$52.39",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731500193265521325",
@@ -1506,9 +1506,9 @@
     },
     {
       "name": "MSDRWIKEY SP-6 Probiotic Fresh Breath Toothpaste Set 130g x 3 Long-Lasting Freshness Oral Care Tools for Enhanced Oral Health",
-      "price": "$23.85",
+      "price": "$11.98",
       "sold": "",
-      "in_stock": true,
+      "in_stock": false,
       "listing_id": "1730280894134915234",
       "image_urls": []
     },
@@ -1545,7 +1545,7 @@
       "image_urls": []
     },
     {
-      "name": "Dolahair Alcohol-Free Organic Batana Oil (60ml) - Batana Oil Hair Growth Moisturizer, Hydrating Strengthening Treatment for Hair & Skin Scalp Care,thanksgiving,christmas",
+      "name": "Dolahair Alcohol-Free Organic Batana Oil (60ml) - Hair Growth Products, Hydrating Moisturizer, Strengthening Treatment for Hair, Scalp & Skin Care, Self Care Products for Men, Thanksgiving Christmas Gift",
       "price": "$9.99",
       "sold": "",
       "in_stock": true,
@@ -1577,7 +1577,7 @@
       "image_urls": []
     },
     {
-      "name": "VUINT-Lighten dark spots-Facial Serum for , Moisturizing Facial Skincare Essence, Soothing and Hydrating, Rejuvenating Skin Elasticity, Making Skin More Tender Comfort Skin Repair",
+      "name": "VUINT-Lighten dark spots-Facial Serum for, Moisturizing Facial Skincare Essence, Soothing and Hydrating, Rejuvenating Skin Elasticity, Making Skin More Tender Comfort Skin Repair",
       "price": "$16.99",
       "sold": "",
       "in_stock": true,
@@ -1586,7 +1586,7 @@
     },
     {
       "name": "Natural Sant Onion, Rosemary and Biotin Shampoo & Treatment (16 Fl Oz/500 ml) Conditioning Restorative",
-      "price": "$20.65",
+      "price": "$20.75",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729410110500540783",
@@ -1602,7 +1602,7 @@
     },
     {
       "name": "Dr. Groot Hair & Scalp Dynamic Duo Set – Korean Hair Care for Hair Thickening & Scalp Care, Biotin, Rosemary, Keratin, Color-Safe",
-      "price": "$49.91",
+      "price": "$52.54",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729483870866543473",
@@ -1618,7 +1618,7 @@
     },
     {
       "name": "GOPURE Sculpt & Tone Arm Cream with 7% ProTight Firming Complex & Ashwagandha Root Extract Daily Hydrating Moisturizer for Loose Skin Repair",
-      "price": "$32.89",
+      "price": "$39.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729627852169646489",
@@ -1626,7 +1626,7 @@
     },
     {
       "name": "GOPURE Power Trio Facial Serums Set - Vitamin C Serum Hyaluronic Acid Serum and Retinol Serum",
-      "price": "$59.99",
+      "price": "$54.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729397197029216665",
@@ -1658,7 +1658,7 @@
     },
     {
       "name": "SHAINA'S VIRAL PICKS - TikTok Exclusive Bundle Makeup Aloe",
-      "price": "$66.97",
+      "price": "$61.91",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731388067003601804",
@@ -1792,7 +1792,7 @@
     },
     {
       "name": "Starr's Wash & Go Bundle",
-      "price": "$73.44",
+      "price": "$67.56",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731571619185857420",
@@ -1879,7 +1879,7 @@
       "image_urls": []
     },
     {
-      "name": "ANECOES Ceramide NP Ivy Skin Facial Lotion - Gentle, Cruelty-Free, Nourishing, Lightweight, Non-Sticky Moisturizer for Sensitive Adults - Barrier Repair, Hydrate, Radiant Glow Moisturizers & Mists (1.75 Fl Oz Bottle)",
+      "name": "ANECOES Ceramide NP Ivy Skin Facial Lotion, Gentle Cruelty-Free Nourishing Lightweight Non-Sticky Moisturizer for Sensitive Adults, Barrier Repair Hydrating Radiant Skincare Products, Dream Face Glow Up, Glow Up Moisturizers & Mists, 1.75 Fl Oz Bottle",
       "price": "$18.69",
       "sold": "",
       "in_stock": true,
@@ -1936,7 +1936,7 @@
     },
     {
       "name": "Duck Compact Cordless Vacuum Cleaner for Home, Car, Office, Pet Hair, Food Particles - Rechargeable",
-      "price": "$39.99",
+      "price": "$59.98",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729607852676780677",
@@ -2007,10 +2007,10 @@
       "image_urls": []
     },
     {
-      "name": "VEV DeepCalm Cortisol Balance Support Magnesium Complex Gummies with Ashwagandha, L-Theanine, Vitamin D3 & Zinc, Vegan, Non-GMO, 90 Count",
+      "name": "VEV DeepCalm Cortisol Balance Support Magnesium Complex Gummies with Ashwagandha, L-Theanine, Vitamin D3 & Zinc, Vegan, Non-GMO, 90 Count Daily Magnesium Supplement Relief Supplement",
       "price": "$25.70",
       "sold": "",
-      "in_stock": true,
+      "in_stock": false,
       "listing_id": "1731688553157399410",
       "image_urls": []
     },
@@ -2023,7 +2023,7 @@
       "image_urls": []
     },
     {
-      "name": "HSIA Women's Underwire Minimizer Bra - Ice Silk, Cool Cardi, Soft Nylon, Adjustable Straps Underwire, Full Coverage, Unlined, Seamless Breathable, T-Shirt Style, Plus Size, Mesh Detail, Hand Wash Only",
+      "name": "HSIA Cool Cardi Women's Underwire Minimizer Bra - Ice Silk,Soft Nylon, Adjustable Straps Underwire, Full Coverage, Unlined, Seamless Breathable, T-Shirt Style, Plus Size, Mesh Detail, Hand Wash Only",
       "price": "$28.07",
       "sold": "",
       "in_stock": true,
@@ -2047,7 +2047,7 @@
       "image_urls": []
     },
     {
-      "name": "MY-LADY Women's Soft Knitted Cap Beanie Wig - Glueless Synthetic Wig, Synthetic Soft Hair, Heat Resistant, Adjustable Fit, Multiple Colors, Adults' Fashion Accessory for Daily Wear, Costumes,christmas",
+      "name": "MY-LADY Women's Soft Knitted Cap Beanie Wig, Glueless Heat Resistant Synthetic Hair, Adjustable Fit, Multiple Colors, Straight/Wavy Texture, Affordable Wigs, Female Fashion Accessory for Daily Wear, Christmas, Cosplay",
       "price": "$17.68",
       "sold": "",
       "in_stock": true,
@@ -2071,7 +2071,7 @@
       "image_urls": []
     },
     {
-      "name": "ROZINO Batana Oil Hair Mask - 7.054 oz (200g) Nourishing Moisturizer, Hydrating Treatment for All Hair Types, Shine Boost, Easy Rinse, Fast-Absorb Formula, Bleach Damage Repair, Hair Treatment",
+      "name": "ROZINO Batana Oil Hair Mask - 7.05 oz (200g), Nourishment, Moisture, Hydrating Formula, Shine Boost, Easy Rinse, Fast-Absorbing, Bleach Damage Repairing, for All Hair Types",
       "price": "$7.99",
       "sold": "",
       "in_stock": true,
@@ -2151,8 +2151,8 @@
       "image_urls": []
     },
     {
-      "name": "Batana Oil,Strong & Healthy Hair, Make Hair Longer Fuller Thicker, Organic Batana Oil with Rosemary,Organic Rosemary Oil Vitamin E Nourish Scalp,for All Hair Types,",
-      "price": "$6.22",
+      "name": "Batana Oil,Strong & Healthy Hair, Make Hair Longer Fuller Thicker, Organic Batana Oil with Rosemary,Organic Rosemary Oil Vitamin E Nourish Scalp,for All Hair Types(Upgraded packaging / New and old packaging shipped randomly)",
+      "price": "$7.66",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731160638537240708",
@@ -2176,7 +2176,7 @@
     },
     {
       "name": "[mixsoon] Bean Collagen Hydrogel Face Mask Sheet, 5-Pack | Deep Hydration & Inner Glow | Fermented Soybean Extract + Plant-Based Collagen | Korean Skincare, K-Beauty",
-      "price": "$17.60",
+      "price": "$16.97",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730641828535374632",
@@ -2184,7 +2184,7 @@
     },
     {
       "name": "GO POP ANC Earbuds, Bluetooth 5.3, 24+ Hr Playtime, Noise Cancelling, Android/iOS, Customizable Sound, IP55 Sweat & Splashproof, 10mm Driver by JLab",
-      "price": "$24.87",
+      "price": "$24.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730202701144298145",
@@ -2208,7 +2208,7 @@
     },
     {
       "name": "[mixsoon] Deep Cleansing Duo | 2-Step Double Cleanse Set: Bean Cleansing Oil 6.59 fl.oz + Centella Foam 5.07 fl.oz | Makeup Remover & Gentle Face Wash for Sensitive Skin | Korean Skincare, K-Beauty",
-      "price": "$26.70",
+      "price": "$25.74",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730708319974691624",
@@ -2216,7 +2216,7 @@
     },
     {
       "name": "Wet & Wild Bundle - URO Women's Probiotic Capsules (30 Servings) and URO Moisture & Mood Capsules (30 Servings) with Ashwagandha and Gingko Biloba",
-      "price": "$29.05",
+      "price": "$39.98",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731431398236263126",
@@ -2248,7 +2248,7 @@
     },
     {
       "name": "Women's Rhinestone Decor Heart Shaped Cut Out High Neck Tee, Elegant Long Sleeve T-Shirt for Spring & Fall, Women's Daily Wear Cute Tops",
-      "price": "$11.70",
+      "price": "$11.45",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729429555579097770",
@@ -2256,7 +2256,7 @@
     },
     {
       "name": "Women's Fashion Solid Color Lace Up Front Fluffy Suede Slip-on Shoes, Casual Comfortable Warm Thermal Lined Shoes, All Match Sneakers For Daily Wear",
-      "price": "$13.03",
+      "price": "$12.54",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729398354719248807",
@@ -2264,7 +2264,7 @@
     },
     {
       "name": "Portable Front & Back Clip-On Phone Selfie Light, LED Selfie Accessories, 2,200 mAh Rechargeable 7-Mode LED Fill Light for Smartphones, Tablets & Laptops #GLOBAL PICKS",
-      "price": "$11.25",
+      "price": "$11.70",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729403125778255972",
@@ -2288,7 +2288,7 @@
     },
     {
       "name": "Plus Size Lace Patchwork Sheer Leggings, Casual High Waist Skinny Pants for Daily Wear, Women's Bottoms for Fall",
-      "price": "$15.03",
+      "price": "$10.79",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729495616322244649",
@@ -2296,7 +2296,7 @@
     },
     {
       "name": "34Pcs Portable Grill Cooking Toy Set BBQ Grill Set For Christmas New Year Gift Kids Outdoor Play toys boys Christmas & Portable Grill Toy Set",
-      "price": "$24.17",
+      "price": "$26.93",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729411841159761927",
@@ -2311,7 +2311,7 @@
       "image_urls": []
     },
     {
-      "name": "Spiritual Warfare Prayers Book - Modern Pocket Faith Aid, Christian Scripture-Based Booktok Book for Overcome Anxiety, Protection, Healing, Loneliness | Daily Devotional | Faith Gift for Women",
+      "name": "Spiritual Warfare Prayers Book - Modern Pocket Faith Aid Christian Scripture-Based Daily Devotional | Faith Gift for Women | Booktok Book for Overcome Anxiety, Protection, Healing, Loneliness",
       "price": "$7.77",
       "sold": "",
       "in_stock": true,
@@ -2319,8 +2319,8 @@
       "image_urls": []
     },
     {
-      "name": "ALIVER Upgrade 6 Shades Lip Tint Set - Super Long-Lasting & High Pigmentation Gloss Lipgloss",
-      "price": "$9.11",
+      "name": "ALIVER Upgrade 6 Shades Lip Tint Set - Super Long-Lasting High Pigmentation Gloss",
+      "price": "$8.61",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729395092403491317",

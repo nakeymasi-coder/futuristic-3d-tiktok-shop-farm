@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 15:39",
+  "generated_at": "2026-12-17 15:40",
   "rules_version": "2026-11-26a",
   "jobs": [
     {
@@ -49,7 +49,7 @@
       "needs": [
         "Video Express in the farm's browser (kept signed in) to build the video"
       ],
-      "since": "2026-12-17 15:39",
+      "since": "2026-12-17 15:40",
       "sent_back": [
         "Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance"
       ],

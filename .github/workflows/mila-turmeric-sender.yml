@@ -24,7 +24,7 @@ jobs:
             farm-jobs.json
           sparse-checkout-cone-mode: false
 
-      - name: Check this is a real accepted Step 9 hand-in with a new cut
+      - name: Verify a new build from an accepted hand-in or active builder claim
         id: gate
         run: |
           python3 - <<'PY'
@@ -57,6 +57,7 @@ jobs:
               cs = json.loads((rd / "chain-state.json").read_text())
           except Exception as e:
               stop(f"chain-state.json unreadable ({e})")
+          st_at = cs.get("opened_at", "")
           o = cs.get("open", {})
           if not (o.get("kind") == "mila" and o.get("step") == 10):
               stop(f"Step 10 is not open for Mila (open: {o})")
@@ -91,9 +92,48 @@ jobs:
               stop("Step 10 was not opened for Mila after the last send-back")
           accepted = [r for r in since if r.get("from") == "Video Agent"
                       and r.get("result") == "waiting on Mila"]
-          if not accepted:
-              stop("no accepted Video Agent Step 9 hand-in since the last send-back")
-          last = accepted[-1]
+          if accepted:
+              last = accepted[-1]
+              source = "accepted-step9"
+          else:
+              # The runner can auto-open QC when new files appear during the
+              # builder's claim, before the same builder's submit returns.
+              # This is only a candidate for private QC, not a fabricated
+              # Step 9 receipt or authority to approve, post, or advance.
+              from datetime import datetime, timezone
+              last = since[-1]
+              claim_path = rd / "steps" / "step9-builds" / "CLAIM.md"
+              try:
+                  claim = dict(line.split(":", 1) for line in claim_path.read_text().splitlines() if ":" in line)
+                  claim = {k.strip(): v.strip() for k, v in claim.items()}
+                  epoch = int(claim["claimed_epoch"])
+                  cap = int(claim["cap_minutes"])
+                  stamp = "%Y-%m-%d %H:%M"
+                  claimed = datetime.strptime(claim["claimed_at"], stamp)
+                  opened = datetime.strptime(last["at"], stamp)
+                  # The runner records wall-clock time and Unix time on the
+                  # same host. Derive opening time using that fixed offset.
+                  claimed_floor = int(claimed.replace(tzinfo=timezone.utc).timestamp())
+                  opened_floor = int(opened.replace(tzinfo=timezone.utc).timestamp())
+                  delta = opened_floor - claimed_floor
+                  live_minutes = 0 <= delta < cap * 60
+                  import re
+                  muse = re.fullmatch(r"muse_[A-Za-z0-9][A-Za-z0-9_-]{3,79}", claim.get("session", ""))
+                  ledger = [json.loads(line) for line in (rd / "sessions.jsonl").read_text().splitlines() if line.strip()]
+                  witnessed = any(e.get("step") == 9 and e.get("role") == "Video Agent"
+                                  and e.get("what") == "CLAIM" and e.get("session") == claim.get("session")
+                                  and e.get("at") == claim.get("claimed_at") for e in ledger)
+                  if not (claim["by"] == "Video Agent" and claim["step"] == "9"
+                          and muse and witnessed and 1 <= cap <= 10 and epoch > 0 and live_minutes
+                          and abs(claimed_floor - epoch) <= 50460
+                          and last.get("from") == "no agent hand-in"
+                          and last.get("result") == "waiting on Mila"
+                          and last.get("output") == "expected: steps/step10-qc/mila-verdict.md"
+                          and st_at == last["at"]):
+                      stop("no accepted hand-in or claim-backed Step 10 opening")
+              except (OSError, ValueError, TypeError, KeyError):
+                  stop("no accepted hand-in or valid Video Agent claim")
+              source = "claim-backed-private-qc"
 
           # 3) Exact current inputs: every build on file matches the hand-off
           #    record, byte for byte.
@@ -122,8 +162,8 @@ jobs:
                   stop("a signed verdict already covers this FINAL.mp4")
 
           fp = hashlib.sha256("\n".join(f"{k}:{v}" for k, v in sorted(actual.items())).encode()).hexdigest()
-          print(f"READY — new accepted cut for {RUN}: FINAL {final}, fingerprint {fp}")
-          out.write(f"send=yes\nfp={fp}\nfinal={final}\n")
+          print(f"READY — {source} cut for {RUN}: FINAL {final}, fingerprint {fp}")
+          out.write(f"send=yes\nfp={fp}\nfinal={final}\nsource={source}\n")
           PY
 
       - name: Verify the private routine credential is available
@@ -160,10 +200,11 @@ jobs:
           URL: https://api.anthropic.com/v1/claude_code/routines/trig_01DmbFEHTmNMz47Z3UUGY8FG/fire
           FP: ${{ steps.gate.outputs.fp }}
           FINAL: ${{ steps.gate.outputs.final }}
+          SOURCE: ${{ steps.gate.outputs.source }}
         run: |
           [ -n "$TOKEN" ] || { echo "::error::NOT SENT — secret MILA_TURMERIC_ROUTINE_TOKEN is not set."; exit 1; }
           [ -n "$URL" ] || { echo "::error::NOT SENT — variable MILA_TURMERIC_ROUTINE_URL is not set."; exit 1; }
-          TEXT="run run-2026-11-25-3 step 10. Accepted Step 9 cut: FINAL.mp4 sha256 ${FINAL}; build-set fingerprint ${FP}; farm-status commit ${GITHUB_SHA}. Review this exact cut only."
+          TEXT="run run-2026-11-25-3 step 10. Private Step 10 QC candidate (${SOURCE}); not approval to post or mark a hand-in accepted. FINAL.mp4 sha256 ${FINAL}; build-set fingerprint ${FP}; farm-status commit ${GITHUB_SHA}. Review this exact cut only."
           BODY=$(python3 -c 'import json,sys; print(json.dumps({"text": sys.argv[1]}))' "$TEXT")
           code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 -X POST "$URL" \
                    -H "Authorization: Bearer ${TOKEN}" -H "anthropic-version: 2023-06-01" \

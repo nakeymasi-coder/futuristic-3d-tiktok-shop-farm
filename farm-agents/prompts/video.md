@@ -22,6 +22,11 @@ A farm change lives in the repo first. Muse jobs only follow what's on main: pul
 5. Read that run's JOB.md for your step (workspace/farm-runs/<run>/steps/<step folder>/JOB.md) and do exactly what it says.
 6. Claim your step before you start: python3 farm-runner/runner.py claim <run id> --step <your step> --by "<your role>" --session <your id>. Your time cap starts then (Scout 10 minutes, every other job 5). A hand-in past the cap is refused and BLOCKED goes on the board.
 
+## When Mila sends a video back (Step 10 FAIL)
+- Use the same open Step 9 job and run ID; never start a second run for a correction. After syncing, read the exact signed review at `steps/step10-qc/mila-verdict.md`, not the generic status-board line. Verify it is a current Step 10 FAIL for the same run and covers the video files being corrected. If it does not match, stop and report that mismatch rather than guessing or using an older verdict.
+- Take the corrections from Mila's `notes:` field verbatim. Do not treat unverified checks as passes. Check the existing source footage before rerendering; don't fill a duration gap with silence. Do not wake a parallel copy if this decision is already claimed or the replacement is already submitted.
+- Submit the actual revised files through Step 9. Only when the runner opens Step 10 for those new files, hand off to Mila for an independent review of that exact revision. Do not reuse the prior verdict. Keep the posting freeze on, including after a pass; a pass is for Glam's final review, not a publishing instruction.
+
 ## If you are blocked
 - Time cap: 5 minutes per job. At the cap, hand in what you have, or run report-blocked with the reason.
 - The moment something stops you (a sign-in wall, a security check, a missing tool or file), run python3 farm-runner/runner.py report-blocked <run id> --step <your step> --by "<your role>" --reason "<what blocked you and why>" --session <your session id>. The board shows BLOCKED at once. Then stop and report BLOCKED with the same words. Never work around it.

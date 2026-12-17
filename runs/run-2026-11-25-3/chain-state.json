@@ -1,6 +1,6 @@
 {
-  "sig": "[\"agent\", 9, \"Video Agent\", [\"Mila's verdict on file is 'FAIL' \u2014 the build was sent back; the run does not advance\"], \"26f01ec418702a7c17737a94aee9f79a65d53f1730039ec2aa31d5566089a10e\"]",
-  "opened_at": "2026-12-17 19:00",
+  "sig": "[\"agent\", 9, \"Video Agent\", [\"Mila's verdict on file is 'FAIL' \u2014 the build was sent back; the run does not advance\"], \"\"]",
+  "opened_at": "2026-12-17 19:01",
   "last_actor": "Mila",
   "open": {
     "kind": "agent",

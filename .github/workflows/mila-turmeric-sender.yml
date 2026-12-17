@@ -1,0 +1,175 @@
+name: Mila turmeric return sender (run-2026-11-25-3 only)
+on:
+  push:
+    branches: [farm-status]
+    paths:
+      - "runs/run-2026-11-25-3/**"
+      - "farm-jobs.json"
+permissions:
+  contents: write   # only to create the one-time dedupe tag
+concurrency:
+  group: mila-turmeric-sender
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            runs/run-2026-11-25-3
+            farm-jobs.json
+          sparse-checkout-cone-mode: false
+
+      - name: Check this is a real accepted Step 9 hand-in with a new cut
+        id: gate
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, sys
+          from pathlib import Path
+
+          RUN = "run-2026-11-25-3"
+          OLD_FINAL = "fe89750d927f1aa632a6212899145f5c5ad7a1a5dd8aaa436aa4a37daf475e34"  # cut failed Dec 17 10:39 AM ET
+          VIDEO = {".mp4", ".mov", ".webm", ".m4v"}
+          rd = Path("runs") / RUN
+          out = open(os.environ["GITHUB_OUTPUT"], "a")
+
+          def stop(why):
+              print(f"NOT SENT — {why}")
+              out.write("send=no\n")
+              sys.exit(0)
+
+          def sha(p):
+              h = hashlib.sha256()
+              with open(p, "rb") as f:
+                  for b in iter(lambda: f.read(1 << 20), b""):
+                      h.update(b)
+              return h.hexdigest()
+
+          if not rd.is_dir():
+              stop("run folder not on this push")
+
+          # 1) Board gate: Step 10 is open for Mila.
+          try:
+              cs = json.loads((rd / "chain-state.json").read_text())
+          except Exception as e:
+              stop(f"chain-state.json unreadable ({e})")
+          o = cs.get("open", {})
+          if not (o.get("kind") == "mila" and o.get("step") == 10):
+              stop(f"Step 10 is not open for Mila (open: {o})")
+          try:
+              jobs = json.loads(Path("farm-jobs.json").read_text())
+              jobs = jobs.get("jobs", jobs) if isinstance(jobs, dict) else jobs
+          except Exception as e:
+              stop(f"farm-jobs.json unreadable ({e})")
+          if not any(j.get("run_id") == RUN and j.get("step") == 10 and j.get("agent") == "Mila" for j in jobs):
+              stop("farm-jobs.json has no open Step 10 job for this run")
+
+          # 2) Accepted Step 9: the newest hand-off record is the Video Agent's
+          #    hand-in that opened Step 10.
+          recs = []
+          for line in (rd / "handoffs.jsonl").read_text().splitlines():
+              line = line.strip()
+              if line:
+                  try:
+                      recs.append(json.loads(line))
+                  except ValueError:
+                      pass
+          if not recs:
+              stop("no hand-off records")
+          # Only records after the last send-back count (a later board refresh
+          # can add a "no agent hand-in" line for the same opening).
+          since = [r for r in recs]
+          for i in range(len(recs) - 1, -1, -1):
+              if recs[i].get("result") == "sent back":
+                  since = recs[i + 1:]
+                  break
+          if not since or any(r.get("step") != 10 or r.get("to") != "Mila" for r in since):
+              stop("Step 10 was not opened for Mila after the last send-back")
+          accepted = [r for r in since if r.get("from") == "Video Agent"
+                      and r.get("result") == "waiting on Mila"]
+          if not accepted:
+              stop("no accepted Video Agent Step 9 hand-in since the last send-back")
+          last = accepted[-1]
+
+          # 3) Exact current inputs: every build on file matches the hand-off
+          #    record, byte for byte.
+          bdir = rd / "steps" / "step9-builds"
+          builds = sorted(p for p in bdir.iterdir() if not p.is_symlink() and p.is_file() and p.suffix.lower() in VIDEO) if bdir.is_dir() else []
+          if not {"C01.mp4", "C02.mp4", "C03.mp4", "C04.mp4", "FINAL.mp4"}.issubset({p.name for p in builds}):
+              stop("all five build files must be present")
+          actual = {f"steps/step9-builds/{p.name}": sha(p) for p in builds}
+          recorded = {i["file"]: i["sha256"] for i in last.get("inputs", [])
+                      if i.get("file", "").startswith("steps/step9-builds/")}
+          if actual != recorded:
+              stop("files on the branch don't match the accepted hand-in record")
+
+          # 4) New cut: FINAL differs from the failed cut, and the signed
+          #    verdict on file doesn't already cover this exact set.
+          final = actual["steps/step9-builds/FINAL.mp4"]
+          if final == OLD_FINAL:
+              stop("FINAL.mp4 is the old failed cut")
+          vf = rd / "steps" / "step10-qc" / "mila-verdict.md"
+          if vf.is_file():
+              covers = ""
+              for line in vf.read_text().splitlines():
+                  if line.startswith("covers:"):
+                      covers = line.split(":", 1)[1].strip()
+              if final in covers.split(","):
+                  stop("a signed verdict already covers this FINAL.mp4")
+
+          fp = hashlib.sha256("\n".join(f"{k}:{v}" for k, v in sorted(actual.items())).encode()).hexdigest()
+          print(f"READY — new accepted cut for {RUN}: FINAL {final}, fingerprint {fp}")
+          out.write(f"send=yes\nfp={fp}\nfinal={final}\n")
+          PY
+
+      - name: Verify the private routine credential is available
+        if: steps.gate.outputs.send == 'yes'
+        env:
+          TOKEN: ${{ secrets.MILA_TURMERIC_ROUTINE_TOKEN }}
+        run: 'test -n "$TOKEN" || { echo "::error::Mila routine secret missing; no cut claimed."; exit 1; }'
+
+      - name: Claim this cut once (dedupe tag)
+        if: steps.gate.outputs.send == 'yes'
+        id: claim
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FP: ${{ steps.gate.outputs.fp }}
+        run: |
+          latest=$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/farm-status" --jq .object.sha)
+          if [ "$latest" != "$GITHUB_SHA" ]; then
+            echo "Not sent: a newer farm status commit superseded this one."
+            exit 0
+          fi
+          if gh api -X POST "repos/${GITHUB_REPOSITORY}/git/refs" \
+               -f ref="refs/tags/mila-turmeric-sent/${FP}" -f sha="${GITHUB_SHA}" >/dev/null 2>&1; then
+            echo "claimed=yes" >> "$GITHUB_OUTPUT"
+            echo "Claimed fingerprint ${FP}."
+          else
+            echo "claimed=no" >> "$GITHUB_OUTPUT"
+            echo "NOT SENT — this cut was already sent (tag exists) or the tag could not be created."
+          fi
+
+      - name: Start the repo-attached Mila reviewer (once)
+        if: steps.claim.outputs.claimed == 'yes'
+        env:
+          TOKEN: ${{ secrets.MILA_TURMERIC_ROUTINE_TOKEN }}
+          URL: https://api.anthropic.com/v1/claude_code/routines/trig_01DmbFEHTmNMz47Z3UUGY8FG/fire
+          FP: ${{ steps.gate.outputs.fp }}
+          FINAL: ${{ steps.gate.outputs.final }}
+        run: |
+          [ -n "$TOKEN" ] || { echo "::error::NOT SENT — secret MILA_TURMERIC_ROUTINE_TOKEN is not set."; exit 1; }
+          [ -n "$URL" ] || { echo "::error::NOT SENT — variable MILA_TURMERIC_ROUTINE_URL is not set."; exit 1; }
+          TEXT="run run-2026-11-25-3 step 10. Accepted Step 9 cut: FINAL.mp4 sha256 ${FINAL}; build-set fingerprint ${FP}; farm-status commit ${GITHUB_SHA}. Review this exact cut only."
+          BODY=$(python3 -c 'import json,sys; print(json.dumps({"text": sys.argv[1]}))' "$TEXT")
+          code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 -X POST "$URL" \
+                   -H "Authorization: Bearer ${TOKEN}" -H "anthropic-version: 2023-06-01" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" -H "Content-Type: application/json" \
+                   --data "$BODY")
+          echo "Routine call HTTP status: ${code}"
+          case "$code" in 2??) echo "SENT — Mila reviewer started for fingerprint ${FP}.";;
+            *) echo "::error::NOT SENT — routine call failed (HTTP ${code}). Tag kept; no automatic retry."; exit 1;; esac
+

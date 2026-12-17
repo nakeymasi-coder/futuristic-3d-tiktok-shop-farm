@@ -120,3 +120,4 @@ HEADLINE: BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mi
 - [2026-12-17 17:38] CLAIM: Step 9 by Video Agent (muse_farm-agent-video) — 10-minute cap
 - [2026-12-17 17:41] Step 9→10: QC handoff copied EVERY build (7 file(s)) + script + listing photo to farm-qc-handoff/run-2026-11-25-3/.
 - [2026-12-17 17:41] CHAIN: no agent hand-in → Mila (Step 10) — waiting on Mila
+- [2026-12-17 12:57] BLOCKED: Step 9 — Video Agent: time cap reached: claimed at 2026-12-17 17:38, 10-minute cap, nothing handed in

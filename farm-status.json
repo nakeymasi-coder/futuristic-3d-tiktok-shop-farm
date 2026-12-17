@@ -1,0 +1,1349 @@
+{
+  "generated_at": "2026-12-17 15:40",
+  "rules_version": "2026-11-26a",
+  "freeze": "ON",
+  "runs": [
+    {
+      "run_id": "run-2026-11-24-1",
+      "pick": "MOCK — TEST Product (Test Brand). Listing ID 0000000000000000000. Picked from the mock showcase for runner verification only.",
+      "model": "Mock Model (TEST)",
+      "mode": "Get Ready With Me",
+      "account": "@glamorousgrammyglowup",
+      "headline": "BLOCKED at Step 2 (Scout) — scout findings on file but the story sentence does not pass — no 'Story:' line in scout.md. The Scout does not hand off without one real sentence in Glam's voice: who this is for and why they'd care (a 'Story:' line in steps/step2-scout/scout.md)",
+      "state": "STOPPED",
+      "open_step": 2,
+      "open_step_name": "Scout",
+      "needs": "sent back to TikTok Scout: scout findings on file but the story sentence does not pass — no 'Story:' line in scout.md. The Scout does not hand off without one real sentence in Glam's voice: who this is for and why they'd care (a 'Story:' line in steps/step2-scout/scout.md)",
+      "owner": "TikTok Scout",
+      "steps": [
+        {
+          "n": 1,
+          "name": "Start Run",
+          "state": "CLEARED",
+          "reason": "run created; config recorded from operator input",
+          "agent": "Indigo (creates the run)"
+        },
+        {
+          "n": 2,
+          "name": "Scout",
+          "state": "WAITING",
+          "reason": "scout findings on file but the story sentence does not pass — no 'Story:' line in scout.md. The Scout does not hand off without one real sentence in Glam's voice: who this is for and why they'd care (a 'Story:' line in steps/step2-scout/scout.md)",
+          "agent": "TikTok Scout"
+        },
+        {
+          "n": 3,
+          "name": "Pick",
+          "state": "INVALID",
+          "reason": "BLOCKED: the pick 'MOCK — TEST Product (Test Brand). Listing ID 0000000000000000000. Picked from the mock showcase for runner verification only.' is not in the saved showcase list (farm-data/showcase-products.json)",
+          "agent": "TikTok Shop Agent"
+        },
+        {
+          "n": 4,
+          "name": "Product Photo",
+          "state": "BLOCKED",
+          "reason": "evidence exists, but an earlier gate has not cleared: listing photo attached: listing-photo.webp",
+          "agent": "TikTok Shop Agent (grabs the listing photo)"
+        },
+        {
+          "n": 5,
+          "name": "Photo Match Check",
+          "state": "BLOCKED",
+          "reason": "evidence exists, but an earlier gate has not cleared: photo MATCH recorded by Mila (grabber: Indigo) against the listing's own image",
+          "agent": "A checker who did not grab the photo"
+        },
+        {
+          "n": 6,
+          "name": "Script",
+          "state": "INVALID",
+          "reason": "script FAILS the Step 6 script check (no-spoken-lines) — script.md carries no LINE rows with quoted spoken lines — there is nothing the script check can read; fix the script — Glam is not the first filter",
+          "agent": "Story Agent (writes or fixes the script)"
+        },
+        {
+          "n": 7,
+          "name": "Styled Image",
+          "state": "WAITING",
+          "reason": "model photo on file (styled-image.jpg) — waiting on Mila's model photo approval",
+          "agent": "Casting agent (Glam's uploaded model), then Mila approves"
+        },
+        {
+          "n": 8,
+          "name": "Package",
+          "state": "INVALID",
+          "reason": "package FAILS lint (CAPTION, DRAWN PRODUCT) — 2 blocking finding(s); run `lint` for detail",
+          "agent": "Story Agent + Video Agent (package)"
+        },
+        {
+          "n": 9,
+          "name": "Build",
+          "state": "INVALID",
+          "reason": "clip length check FAILS before Mila — MOCK-build-1.mp4: can't read its length — submit the build as an .mp4 straight from Video Express; MOCK-build-2.mp4: can't read its length — submit the build as an .mp4 straight from Video Express",
+          "agent": "Indigo (build)"
+        },
+        {
+          "n": 10,
+          "name": "Checks — Mila (QC owner)",
+          "state": "WAITING",
+          "reason": "the verdict on file was collected before verdicts were tied to the exact builds — Mila's check needs to be collected again for these builds",
+          "agent": "Mila (QC)"
+        },
+        {
+          "n": 11,
+          "name": "Caption & Post",
+          "state": "FROZEN",
+          "reason": "posting freeze is ON — the runner has no posting action; Step 11 never clears here",
+          "agent": "Glam (lifts the freeze)"
+        }
+      ],
+      "review_status": "Not ready — waiting on Mila's check",
+      "watch_links": [
+        {
+          "file": "MOCK-build-1.mp4",
+          "url": ""
+        },
+        {
+          "file": "MOCK-build-2.mp4",
+          "url": ""
+        }
+      ],
+      "is_test": true,
+      "handoffs": [
+        {
+          "at": "2026-11-25 01:20",
+          "from": "Start a Run",
+          "to": "TikTok Scout",
+          "step": 2,
+          "what": "SENT BACK to TikTok Scout: scout findings on file but the story sentence does not pass — no 'Story:' line in scout.md. The Scout does not hand off without one real sentence in Glam's voice: who this is for and why they'd care (a 'Story:' line in steps/step2-scout/scout.md)",
+          "inputs": [],
+          "output": "expected: steps/step2-scout/scout.md",
+          "result": "sent back"
+        }
+      ],
+      "open_job": {
+        "step": 2,
+        "agent": "TikTok Scout",
+        "job_file": "steps/step2-scout/JOB.md",
+        "job": "Trends-only quick check, capped at 10 minutes: find what is rising on TikTok today for the shop account (trending sounds, hashtags, top videos in the category) and put real, named, dated findings on the run. Do not page the showcase. Bring the one story sentence on a 'Story:' line: who this is for and why they'd care, in Glam's voice, the way she'd say it to a friend. No sentence, no handoff.",
+        "needs": [
+          "the farm's TikTok browser (Glam keeps it signed in) to read today's trends",
+          "an AI model (Claude, Muse/Indigo or another assigned agent) to do the writing — the runner itself never writes"
+        ],
+        "since": "2026-11-25 01:20",
+        "sent_back": [
+          "scout findings on file but the story sentence does not pass — no 'Story:' line in scout.md. The Scout does not hand off without one real sentence in Glam's voice: who this is for and why they'd care (a 'Story:' line in steps/step2-scout/scout.md)"
+        ]
+      }
+    },
+    {
+      "run_id": "run-2026-11-25-1",
+      "pick": "BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth",
+      "model": "",
+      "mode": "",
+      "account": "@glamorousgrammyglowup",
+      "headline": "BLOCKED at Step 6 (Script) — an approval is on file but it is not Mila's signed verdict (no valid signature) — a typed 'checker: Mila' never counts — waiting on Mila's signed script approval",
+      "state": "BLOCKED",
+      "open_step": 6,
+      "open_step_name": "Script",
+      "needs": "Mila — needs: an AI model (Claude, Muse/Indigo or another assigned agent) to do the writing — the runner itself never writes",
+      "owner": "Mila",
+      "steps": [
+        {
+          "n": 1,
+          "name": "Start Run",
+          "state": "CLEARED",
+          "reason": "run created; config recorded from operator input",
+          "agent": "Indigo (creates the run)"
+        },
+        {
+          "n": 2,
+          "name": "Scout",
+          "state": "CLEARED",
+          "reason": "scout findings + story sentence on file (smart story check passed)",
+          "agent": "TikTok Scout"
+        },
+        {
+          "n": 3,
+          "name": "Pick",
+          "state": "CLEARED",
+          "reason": "pick recorded: BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth",
+          "agent": "TikTok Shop Agent"
+        },
+        {
+          "n": 4,
+          "name": "Product Photo",
+          "state": "CLEARED",
+          "reason": "listing photo attached: bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+          "agent": "TikTok Shop Agent (grabs the listing photo)"
+        },
+        {
+          "n": 5,
+          "name": "Photo Match Check",
+          "state": "CLEARED",
+          "reason": "photo MATCH recorded by Photo Match Checker (grabber: TikTok Shop Agent) against the listing's own image",
+          "agent": "A checker who did not grab the photo"
+        },
+        {
+          "n": 6,
+          "name": "Script",
+          "state": "WAITING",
+          "reason": "an approval is on file but it is not Mila's signed verdict (no valid signature) — a typed 'checker: Mila' never counts — waiting on Mila's signed script approval",
+          "agent": "Mila (script approval)"
+        },
+        {
+          "n": 7,
+          "name": "Styled Image",
+          "state": "WAITING",
+          "reason": "no model photo on file (steps/step7-styled/) — the Casting / Image Agent submits Glam's uploaded model photo",
+          "agent": "Casting agent (Glam's uploaded model), then Mila approves"
+        },
+        {
+          "n": 8,
+          "name": "Package",
+          "state": "WAITING",
+          "reason": "no package on file (steps/step8-package/package.md)",
+          "agent": "Story Agent + Video Agent (package)"
+        },
+        {
+          "n": 9,
+          "name": "Build",
+          "state": "WAITING",
+          "reason": "no build files on file (steps/step9-builds/)",
+          "agent": "Indigo (build)"
+        },
+        {
+          "n": 10,
+          "name": "Checks — Mila (QC owner)",
+          "state": "WAITING",
+          "reason": "no QC verdict collected — human gate: Mila's check (QC owner) has not ruled on this build",
+          "agent": "Mila (QC)"
+        },
+        {
+          "n": 11,
+          "name": "Caption & Post",
+          "state": "FROZEN",
+          "reason": "posting freeze is ON — the runner has no posting action; Step 11 never clears here",
+          "agent": "Glam (lifts the freeze)"
+        }
+      ],
+      "review_status": "No build yet",
+      "watch_links": [],
+      "is_test": false,
+      "handoffs": [
+        {
+          "at": "2026-11-25 13:56",
+          "from": "Start a Run",
+          "to": "TikTok Scout",
+          "step": 2,
+          "what": "job opened for TikTok Scout: scout.md with real findings and a Story: line",
+          "inputs": [],
+          "output": "expected: steps/step2-scout/scout.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 14:12",
+          "from": "TikTok Scout",
+          "to": "TikTok Scout",
+          "step": 2,
+          "what": "TikTok Scout submitted; SENT BACK to TikTok Scout: scout findings on file but the story sentence does not pass — story sentence FAILED the smart story check — it contains a number: it names a spec, not a person (label copy does not leave the Scout). The Scout does not hand off without one real sentence in Glam's voice: who this is for and why they'd care (a 'Story:' line in steps/step2-scout/scout.md)",
+          "inputs": [],
+          "output": "steps/step2-scout/scout.md (sha256 db8248191d7f02ed…)",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-11-25 14:13",
+          "from": "TikTok Scout",
+          "to": "TikTok Shop Agent",
+          "step": 3,
+          "what": "job opened for TikTok Shop Agent: pick.md with a product: line and the listing ID/link",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            }
+          ],
+          "output": "steps/step2-scout/scout.md (sha256 6432c62f850e75ae…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 14:40",
+          "from": "TikTok Shop Agent",
+          "to": "TikTok Shop Agent",
+          "step": 4,
+          "what": "job opened for TikTok Shop Agent: the real listing photo (an image file)",
+          "inputs": [
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            }
+          ],
+          "output": "steps/step3-pick/pick.md (sha256 08917f41a00e4a34…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 14:42",
+          "from": "TikTok Shop Agent",
+          "to": "Photo Match checker",
+          "step": 5,
+          "what": "job opened for Photo Match checker: match-verdict.md (written by record-match)",
+          "inputs": [
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            }
+          ],
+          "output": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png (sha256 f4560cb38c7d133a…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 14:44",
+          "from": "Photo Match Checker",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "job opened for Story Agent: script.md",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            },
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step4-photo/photo-source.md",
+              "sha256": "4e15ec6d5db89ef5ebf9eecd03d9d229e170fffec62bbba7c09d730b8483f70c"
+            }
+          ],
+          "output": "steps/step5-match/match-verdict.md (sha256 b8e1652de44088ed…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 14:44",
+          "from": "Photo Match Checker",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "job opened for Story Agent: script.md",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            },
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step4-photo/photo-source.md",
+              "sha256": "4e15ec6d5db89ef5ebf9eecd03d9d229e170fffec62bbba7c09d730b8483f70c"
+            }
+          ],
+          "output": "steps/step5-match/match-verdict.md (sha256 2a5b65f864e42f17…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 14:45",
+          "from": "Story Agent",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "Story Agent submitted; SENT BACK to Story Agent: script line 19 sets up a before-and-after ('hair flip') — never, for any product",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            },
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step4-photo/photo-source.md",
+              "sha256": "4e15ec6d5db89ef5ebf9eecd03d9d229e170fffec62bbba7c09d730b8483f70c"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 24403877021661a4…)",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-11-25 14:46",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "e5b493d4c604d8b2957f827d574ea520525731a383d60fa1a3776aea0ff9ad5e"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 e5b493d4c604d8b2…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-25 14:47",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "a2555d2e1d9dfc460ce65f04ecdeef433ef0a085466da18aac2c2d85ed317c73"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 a2555d2e1d9dfc46…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-25 14:48",
+          "from": "Mila",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "Mila submitted; SENT BACK to Story Agent: Mila sent the script back: LINE 3 'don't feel weighed down' promises a result the listing doesn't state; use 'It's lightweight, a quick little massage between your braids and twists.' Clips 1 and 4: add 'no bottles or products anywhere in frame' to the bathroom shots. Keep the opener's on-screen text off the label. Swap #selfcarenight for #scalpoil.",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            },
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step4-photo/photo-source.md",
+              "sha256": "4e15ec6d5db89ef5ebf9eecd03d9d229e170fffec62bbba7c09d730b8483f70c"
+            }
+          ],
+          "output": "expected: steps/step6-script/script.md",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-11-25 14:48",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "8d3055d57341565d38461c7740316dec794697042f7a6b107433fbcd3a1c90bd"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 8d3055d57341565d…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-25 14:49",
+          "from": "Mila",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "Mila submitted; SENT BACK to Story Agent: Mila sent the script back: Earlier notes all fixed. New: add 'no bottles or products anywhere in frame' to clips 2 and 3; keep the on-screen 'linked below' CTA off the label; line 2 'a few drops straight on the parts' gives a dose the listing doesn't state, use 'Rosemary and mint, pressed right along the parts.'",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            },
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step4-photo/photo-source.md",
+              "sha256": "4e15ec6d5db89ef5ebf9eecd03d9d229e170fffec62bbba7c09d730b8483f70c"
+            }
+          ],
+          "output": "expected: steps/step6-script/script.md",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-11-25 14:49",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "dcb15a000aeb5c21440c45e34ae3a2a64ba26c945f4b57348c5291a798f4f11f"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 dcb15a000aeb5c21…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-25 14:50",
+          "from": "Mila",
+          "to": "Casting / Image Agent",
+          "step": 7,
+          "what": "job opened for Casting / Image Agent: the uploaded model photo (an image file)",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "dcb15a000aeb5c21440c45e34ae3a2a64ba26c945f4b57348c5291a798f4f11f"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "08917f41a00e4a342ecf59c98507ff3ca9c26c392932386f4525d4c3e213aaf3"
+            },
+            {
+              "file": "steps/step4-photo/bask-lather-scalp-stimulator-listing-1729385609961706380.png",
+              "sha256": "f4560cb38c7d133a1be0735fdbda158181ba785eb9f00eae544b8f5ffb0bc98d"
+            },
+            {
+              "file": "steps/step4-photo/photo-source.md",
+              "sha256": "4e15ec6d5db89ef5ebf9eecd03d9d229e170fffec62bbba7c09d730b8483f70c"
+            }
+          ],
+          "output": "expected: steps/step7-styled/",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 17:29",
+          "from": "Mila",
+          "to": "TikTok Shop Agent",
+          "step": 3,
+          "what": "SENT BACK to TikTok Shop Agent: BLOCKED: the pick 'BASK AND LATHER Scalp Stimulator Hair Growth Oil - Lightweight Rosemary & Mint Blend for Thicker, Fuller Hair, Alopecia Support & Hair Regrowth' is not in the saved showcase list (farm-data/showcase-products.json)",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "6432c62f850e75aea0885303904122d551e7156a1867bf18600c594b33931860"
+            }
+          ],
+          "output": "expected: steps/step3-pick/pick.md",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-12-03 14:57",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "dcb15a000aeb5c21440c45e34ae3a2a64ba26c945f4b57348c5291a798f4f11f"
+            }
+          ],
+          "output": "expected: Mila's approval or send-back",
+          "result": "waiting on Mila"
+        }
+      ],
+      "open_job": {
+        "step": 6,
+        "agent": "Mila",
+        "job_file": "steps/step6-script/JOB.md",
+        "job": "Read the script against the farm laws and the real listing photo. Place your verdict ONLY by running the Mila sign workflow (mila-sign.yml) with run <run>, step 6, verdict APPROVE or SENDBACK, notes listing every fix, and your own session id; it signs with the key only it holds and approves or sends back to the Story Agent. Your approval covers this exact script; the Casting / Image Agent starts the moment you approve. Glam is not asked; she rules once, on the finished video.",
+        "needs": [
+          "Mila (an AI agent) to read the script against the farm laws"
+        ],
+        "since": "2026-12-03 14:57",
+        "sent_back": []
+      }
+    },
+    {
+      "run_id": "run-2026-11-25-2",
+      "pick": "Bask and Lather Scalp Stimulator Oil, Rosemary & Mint (listing 1729385609961706380)",
+      "model": "",
+      "mode": "",
+      "account": "@glamorousgrammyglowup",
+      "headline": "BLOCKED at Step 3 — TikTok Shop Agent reported BLOCKED: No lineup product has a saved real listing photo — farm-data/products/ is empty and all 14 weekly-lineup products carry photo_status BLOCKED (Streamer Desktop sign-in needed, Glam signs in herself). No pick can be finalized: Step 3 requires a lineup product whose real listing photos are saved, and Step 4 cannot attach a photo that does not exist. No substitute photo will be used. (2026-11-25 18:08)",
+      "state": "STOPPED",
+      "open_step": 3,
+      "open_step_name": "Pick",
+      "needs": "TikTok Shop Agent reported BLOCKED: No lineup product has a saved real listing photo — farm-data/products/ is empty and all 14 weekly-lineup products carry photo_status BLOCKED (Streamer Desktop sign-in needed, Glam signs in herself). No pick can be finalized: Step 3 requires a lineup product whose real listing photos are saved, and Step 4 cannot attach a photo that does not exist. No substitute photo will be used.",
+      "owner": "TikTok Shop Agent",
+      "steps": [
+        {
+          "n": 1,
+          "name": "Start Run",
+          "state": "CLEARED",
+          "reason": "run created; config recorded from operator input",
+          "agent": "Indigo (creates the run)"
+        },
+        {
+          "n": 2,
+          "name": "Scout",
+          "state": "CLEARED",
+          "reason": "scout findings + story sentence on file (smart story check passed)",
+          "agent": "TikTok Scout"
+        },
+        {
+          "n": 3,
+          "name": "Pick",
+          "state": "WAITING",
+          "reason": "no pick record on file (steps/step3-pick/pick.md)",
+          "agent": "TikTok Shop Agent"
+        },
+        {
+          "n": 4,
+          "name": "Product Photo",
+          "state": "WAITING",
+          "reason": "no product photo attached — no photo in hand, no scene, no script, full stop",
+          "agent": "TikTok Shop Agent (grabs the listing photo)"
+        },
+        {
+          "n": 5,
+          "name": "Photo Match Check",
+          "state": "WAITING",
+          "reason": "no match verdict recorded — the grabbed photo has not been checked against the listing's own image",
+          "agent": "A checker who did not grab the photo"
+        },
+        {
+          "n": 6,
+          "name": "Script",
+          "state": "WAITING",
+          "reason": "no script on file (steps/step6-script/script.md)",
+          "agent": "Story Agent (writes or fixes the script)"
+        },
+        {
+          "n": 7,
+          "name": "Styled Image",
+          "state": "WAITING",
+          "reason": "no model photo on file (steps/step7-styled/) — the Casting / Image Agent submits Glam's uploaded model photo",
+          "agent": "Casting agent (Glam's uploaded model), then Mila approves"
+        },
+        {
+          "n": 8,
+          "name": "Package",
+          "state": "WAITING",
+          "reason": "no package on file (steps/step8-package/package.md)",
+          "agent": "Story Agent + Video Agent (package)"
+        },
+        {
+          "n": 9,
+          "name": "Build",
+          "state": "WAITING",
+          "reason": "no build files on file (steps/step9-builds/)",
+          "agent": "Indigo (build)"
+        },
+        {
+          "n": 10,
+          "name": "Checks — Mila (QC owner)",
+          "state": "WAITING",
+          "reason": "no QC verdict collected — human gate: Mila's check (QC owner) has not ruled on this build",
+          "agent": "Mila (QC)"
+        },
+        {
+          "n": 11,
+          "name": "Caption & Post",
+          "state": "FROZEN",
+          "reason": "posting freeze is ON — the runner has no posting action; Step 11 never clears here",
+          "agent": "Glam (lifts the freeze)"
+        }
+      ],
+      "review_status": "No build yet",
+      "watch_links": [],
+      "is_test": false,
+      "handoffs": [
+        {
+          "at": "2026-11-25 15:40",
+          "from": "Start a Run",
+          "to": "TikTok Scout",
+          "step": 2,
+          "what": "job opened for TikTok Scout: scout.md with real findings and a Story: line",
+          "inputs": [],
+          "output": "expected: steps/step2-scout/scout.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 18:04",
+          "from": "Start a Run",
+          "to": "TikTok Shop Agent",
+          "step": 3,
+          "what": "job opened for TikTok Shop Agent: pick.md with a product: line and the listing ID/link",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "793842ef26302ae8d9b2aece1b2a9acf7b8a44451a2dd74d080734e5db4ef432"
+            }
+          ],
+          "output": "expected: steps/step3-pick/pick.md",
+          "result": "handed off"
+        }
+      ],
+      "open_job": {
+        "step": 3,
+        "agent": "TikTok Shop Agent",
+        "job_file": "steps/step3-pick/JOB.md",
+        "job": "Pick the day's product from this week's lineup (farm-data/weekly-lineup.json). Start with the stock and price check: a sold-out product gets skipped and the next one is picked. Write the pick record with a 'product:' line (exact listing name) and the listing ID or link.",
+        "needs": [
+          "TikTok Shop Streamer Desktop / LIVE Manager (Glam signs it in herself) for the stock and price check on the picked product"
+        ],
+        "since": "2026-11-25 18:04",
+        "sent_back": []
+      }
+    },
+    {
+      "run_id": "run-2026-11-25-3",
+      "pick": "Turmeric + Honey Body Oil - Plant-Based Body Care Massage Oil, Gentle Hydrating Moisture-Booster, 7-Day Turmeric Aid, Nourishing Antioxidant Self Care Product, Winter Warmth for Adults, All Skin Types, 200ml",
+      "model": "",
+      "mode": "",
+      "account": "@glamorousgrammyglowup",
+      "headline": "STOPPED at Step 10 (Checks — Mila (QC owner)) — Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+      "state": "STOPPED",
+      "open_step": 10,
+      "open_step_name": "Checks — Mila (QC owner)",
+      "needs": "sent back to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+      "owner": "Video Agent",
+      "steps": [
+        {
+          "n": 1,
+          "name": "Start Run",
+          "state": "CLEARED",
+          "reason": "run created; config recorded from operator input",
+          "agent": "Indigo (creates the run)"
+        },
+        {
+          "n": 2,
+          "name": "Scout",
+          "state": "CLEARED",
+          "reason": "scout findings + story sentence on file (smart story check passed)",
+          "agent": "TikTok Scout"
+        },
+        {
+          "n": 3,
+          "name": "Pick",
+          "state": "CLEARED",
+          "reason": "pick recorded: Turmeric + Honey Body Oil - Plant-Based Body Care Massage Oil, Gentle Hydrating Moisture-Booster, 7-Day Turmeric Aid, Nourishing Antioxidant Self Care Product, Winter Warmth for Adults, All Skin Types, 200ml",
+          "agent": "TikTok Shop Agent"
+        },
+        {
+          "n": 4,
+          "name": "Product Photo",
+          "state": "CLEARED",
+          "reason": "listing photo attached: 00.jpg",
+          "agent": "TikTok Shop Agent (grabs the listing photo)"
+        },
+        {
+          "n": 5,
+          "name": "Photo Match Check",
+          "state": "CLEARED",
+          "reason": "photo MATCH recorded by Photo Match checker (grabber: TikTok Shop Agent) against the listing's own image",
+          "agent": "A checker who did not grab the photo"
+        },
+        {
+          "n": 6,
+          "name": "Script",
+          "state": "CLEARED",
+          "reason": "script on file, passing the script check, and Mila's signed approval on file",
+          "agent": "Mila (script approval)"
+        },
+        {
+          "n": 7,
+          "name": "Styled Image",
+          "state": "CLEARED",
+          "reason": "model photo on file (casting-pick-run-2026-11-25-3.jpg) and Mila's approval recorded",
+          "agent": "Casting agent (Glam's uploaded model), then Mila approves"
+        },
+        {
+          "n": 8,
+          "name": "Package",
+          "state": "CLEARED",
+          "reason": "package on file and passing lint (references-only, no drawn product)",
+          "agent": "Story Agent + Video Agent (package)"
+        },
+        {
+          "n": 9,
+          "name": "Build",
+          "state": "CLEARED",
+          "reason": "build file(s) on file and measured: C01.mp4, C02.mp4, C03.mp4, C04.mp4, FINAL.mp4",
+          "agent": "Indigo (build)"
+        },
+        {
+          "n": 10,
+          "name": "Checks — Mila (QC owner)",
+          "state": "INVALID",
+          "reason": "Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+          "agent": "Mila (QC)"
+        },
+        {
+          "n": 11,
+          "name": "Caption & Post",
+          "state": "FROZEN",
+          "reason": "posting freeze is ON — the runner has no posting action; Step 11 never clears here",
+          "agent": "Glam (lifts the freeze)"
+        }
+      ],
+      "review_status": "Failed Mila's check — sent back to be rebuilt",
+      "watch_links": [
+        {
+          "file": "C01.mp4",
+          "url": ""
+        },
+        {
+          "file": "C02.mp4",
+          "url": ""
+        },
+        {
+          "file": "C03.mp4",
+          "url": ""
+        },
+        {
+          "file": "C04.mp4",
+          "url": ""
+        },
+        {
+          "file": "FINAL.mp4",
+          "url": ""
+        }
+      ],
+      "is_test": false,
+      "handoffs": [
+        {
+          "at": "2026-11-25 16:26",
+          "from": "Start a Run",
+          "to": "TikTok Scout",
+          "step": 2,
+          "what": "job opened for TikTok Scout: scout.md with real findings and a Story: line",
+          "inputs": [],
+          "output": "expected: steps/step2-scout/scout.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 17:32",
+          "from": "Start a Run",
+          "to": "TikTok Shop Agent",
+          "step": 3,
+          "what": "job opened for TikTok Shop Agent: pick.md with a product: line and the listing ID/link",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "593331334a96b5b0321ed6fd798fa98d110429bb8c492f26e5a28e839a5f04ed"
+            }
+          ],
+          "output": "expected: steps/step3-pick/pick.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 21:02",
+          "from": "Start a Run",
+          "to": "TikTok Shop Agent",
+          "step": 4,
+          "what": "job opened for TikTok Shop Agent: the real listing photo (an image file)",
+          "inputs": [
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            }
+          ],
+          "output": "expected: steps/step4-photo/",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 21:03",
+          "from": "TikTok Shop Agent",
+          "to": "Photo Match checker",
+          "step": 5,
+          "what": "job opened for Photo Match checker: match-verdict.md (written by record-match)",
+          "inputs": [
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            }
+          ],
+          "output": "steps/step4-photo/00.jpg (sha256 470dccbf175a57f5…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 21:03",
+          "from": "TikTok Shop Agent",
+          "to": "Photo Match checker",
+          "step": 5,
+          "what": "job opened for Photo Match checker: match-verdict.md (written by record-match)",
+          "inputs": [
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            }
+          ],
+          "output": "expected: steps/step5-match/match-verdict.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 21:05",
+          "from": "Photo Match checker",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "job opened for Story Agent: script.md",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "593331334a96b5b0321ed6fd798fa98d110429bb8c492f26e5a28e839a5f04ed"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "steps/step5-match/match-verdict.md (sha256 6d951abb3e0a6ea3…)",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 21:05",
+          "from": "Photo Match checker",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "job opened for Story Agent: script.md",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "593331334a96b5b0321ed6fd798fa98d110429bb8c492f26e5a28e839a5f04ed"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step6-script/script.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-25 21:07",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "2b8936dc333b921786a3efaa4c5f685f6a74ee71f48b6b688d52b074ce6caa73"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 2b8936dc333b9217…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-25 21:57",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "2b8936dc333b921786a3efaa4c5f685f6a74ee71f48b6b688d52b074ce6caa73"
+            }
+          ],
+          "output": "expected: Mila's approval or send-back",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-26 14:18",
+          "from": "Mila",
+          "to": "Story Agent",
+          "step": 6,
+          "what": "Mila submitted; SENT BACK to Story Agent: Mila sent the script back: Checked script.md (sha256 2b8936dc...) against the farm laws, the mila_scorecard and the real listing photo 00.jpg (Turmeric Plant massage Oil bottle, product-only). Passing: 4 spoken lines of 10, 10, 9 and 10 words; person-first hook to the viewer in LINE 1 with on-screen hook text; soft CTA up top and one spoken CTA (tap the orange cart) in the last line only; no price, sold count, urgency, specs or I-used-it claims; product kept off frame in every AI clip and shown only as the real listing photo close-up; caption first line names the product. FIXES NEEDED (send back to Story Agent): 1) LINE 4 direction: she turns back smiling with arms relaxed right after the oil shots, which reads as an after reveal (no before-and-after law). Frame face and shoulders only, no arm or skin focus, no glow, no reveal, then the real listing photo close-up. 2) LINE 1 staging: towel-only fresh-from-the-shower is a moderation risk on a Shop video. Put her in a robe or a towel wrapped high, chest-up framing, nothing suggestive. 3) LINE 3 spoken: glide on smooth can be heard as a smooth-skin result. Say only the motion, for example: Watch it glide on, slow and easy, right here. 4) Hashtags: #Over40 is an audience tag, not a product tag. Swap it for a product tag such as #BodyOil or #ShowerRoutine. Everything else stays as is.",
+          "inputs": [
+            {
+              "file": "steps/step2-scout/scout.md",
+              "sha256": "593331334a96b5b0321ed6fd798fa98d110429bb8c492f26e5a28e839a5f04ed"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step6-script/script.md",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-11-26 14:24",
+          "from": "Story Agent",
+          "to": "Mila",
+          "step": 6,
+          "what": "job opened for Mila: approve the exact script (steps/step6-script/script.md) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            }
+          ],
+          "output": "steps/step6-script/script.md (sha256 600867d52cb3edd6…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-26 14:27",
+          "from": "Mila",
+          "to": "Casting / Image Agent",
+          "step": 7,
+          "what": "job opened for Casting / Image Agent: the uploaded model photo (an image file)",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step3-pick/pick.md",
+              "sha256": "1fee3b43216d6cf795fb3c46fc86763e54d7385778a1a744cf1f111e1cfb0af5"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step7-styled/",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-26 14:33",
+          "from": "Casting / Image Agent",
+          "to": "Mila",
+          "step": 7,
+          "what": "job opened for Mila: approve the model photo (steps/step7-styled/) or send it back with notes",
+          "inputs": [
+            {
+              "file": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step7-styled/model-thursday-pink-blonde.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            }
+          ],
+          "output": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg (sha256 26baf9a35a9b4033…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-26 14:38",
+          "from": "Mila",
+          "to": "Story Agent + Video Agent",
+          "step": 8,
+          "what": "job opened for Story Agent + Video Agent: package.md (clip prompts + hook + Caption:)",
+          "inputs": [
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step7-styled/model-thursday-pink-blonde.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step8-package/package.md",
+          "result": "handed off"
+        },
+        {
+          "at": "2026-11-26 14:44",
+          "from": "no agent hand-in",
+          "to": "Video Agent",
+          "step": 9,
+          "what": "job opened for Video Agent: the build video file(s)",
+          "inputs": [
+            {
+              "file": "steps/step8-package/package.md",
+              "sha256": "5e45f48d99d38954f0604bd2befb5a64b312ad9ee1b273140f92de04a33d566f"
+            },
+            {
+              "file": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step7-styled/model-thursday-pink-blonde.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step9-builds/",
+          "result": "handed off",
+          "logged_from": "Mila"
+        },
+        {
+          "at": "2026-11-26 15:22",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "cf336c3231934dd94751060470053e27d1ff7741fae3dd02e5aa1bb36fb538b5"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "3914e1b45e0b210b61059a54aa03b671e70bb6132575921e754dadd72e9d18b1"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "7b4264a40fc0e7d0b22a0dafaf2dec743fbae69a678d7fadd8767f86bc90b7fb"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "1c5b81ae803a8b7762d5ea4062669c4938876e98ff9ed655757647fced1cb238"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step10-qc/mila-verdict.md",
+          "result": "waiting on Mila",
+          "logged_from": "Mila"
+        },
+        {
+          "at": "2026-11-26 15:29",
+          "from": "Mila",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "cf336c3231934dd94751060470053e27d1ff7741fae3dd02e5aa1bb36fb538b5"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "3914e1b45e0b210b61059a54aa03b671e70bb6132575921e754dadd72e9d18b1"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "7b4264a40fc0e7d0b22a0dafaf2dec743fbae69a678d7fadd8767f86bc90b7fb"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "1c5b81ae803a8b7762d5ea4062669c4938876e98ff9ed655757647fced1cb238"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "steps/step10-qc/mila-verdict.md (sha256 974ae0573866677b…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-11-26 15:41",
+          "from": "Mila",
+          "to": "Video Agent",
+          "step": 9,
+          "what": "SENT BACK to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+          "inputs": [
+            {
+              "file": "steps/step8-package/package.md",
+              "sha256": "5e45f48d99d38954f0604bd2befb5a64b312ad9ee1b273140f92de04a33d566f"
+            },
+            {
+              "file": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step7-styled/model-thursday-pink-blonde.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step9-builds/",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-12-07 05:11",
+          "from": "Video Agent",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "cf336c3231934dd94751060470053e27d1ff7741fae3dd02e5aa1bb36fb538b5"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "3914e1b45e0b210b61059a54aa03b671e70bb6132575921e754dadd72e9d18b1"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "7b4264a40fc0e7d0b22a0dafaf2dec743fbae69a678d7fadd8767f86bc90b7fb"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "1c5b81ae803a8b7762d5ea4062669c4938876e98ff9ed655757647fced1cb238"
+            },
+            {
+              "file": "steps/step9-builds/FINAL.mp4",
+              "sha256": "fe89750d927f1aa632a6212899145f5c5ad7a1a5dd8aaa436aa4a37daf475e34"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "steps/step9-builds/FINAL.mp4 (sha256 fe89750d927f1aa6…)",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-12-07 05:11",
+          "from": "no agent hand-in",
+          "to": "Mila",
+          "step": 10,
+          "what": "job opened for Mila: QC check of every build in the handoff folder",
+          "inputs": [
+            {
+              "file": "steps/step9-builds/C01.mp4",
+              "sha256": "4c3c16f7826bafc1485033e48ba58c19823caf87f77f5cc03532daf720952a12"
+            },
+            {
+              "file": "steps/step9-builds/C02.mp4",
+              "sha256": "40d321d4d9e3bccc887aa9f1cd5f64e78a844c10d2f98b1aa8e3cf4716d3148c"
+            },
+            {
+              "file": "steps/step9-builds/C03.mp4",
+              "sha256": "9d68da62d32858d1b6d6389538c032daa48df14428aeb0b94379fb29b1168772"
+            },
+            {
+              "file": "steps/step9-builds/C04.mp4",
+              "sha256": "9ccd2714617ff157f4826e27c716f5ccc4f5305ac4cd43e60ec764f47faef14c"
+            },
+            {
+              "file": "steps/step9-builds/FINAL.mp4",
+              "sha256": "fe89750d927f1aa632a6212899145f5c5ad7a1a5dd8aaa436aa4a37daf475e34"
+            },
+            {
+              "file": "steps/step6-script/script.md",
+              "sha256": "600867d52cb3edd6ad2e6d9d4c5c65428ea8a860a700161ce3698672bc1d7537"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step10-qc/mila-verdict.md",
+          "result": "waiting on Mila"
+        },
+        {
+          "at": "2026-12-17 15:39",
+          "from": "Mila",
+          "to": "Video Agent",
+          "step": 9,
+          "what": "Mila submitted; SENT BACK to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+          "inputs": [
+            {
+              "file": "steps/step8-package/package.md",
+              "sha256": "5e45f48d99d38954f0604bd2befb5a64b312ad9ee1b273140f92de04a33d566f"
+            },
+            {
+              "file": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step7-styled/model-thursday-pink-blonde.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "steps/step10-qc/mila-verdict.md (sha256 c380f75c0b5ab6e1…)",
+          "result": "sent back"
+        },
+        {
+          "at": "2026-12-17 15:40",
+          "from": "Mila",
+          "to": "Video Agent",
+          "step": 9,
+          "what": "SENT BACK to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
+          "inputs": [
+            {
+              "file": "steps/step8-package/package.md",
+              "sha256": "5e45f48d99d38954f0604bd2befb5a64b312ad9ee1b273140f92de04a33d566f"
+            },
+            {
+              "file": "steps/step7-styled/casting-pick-run-2026-11-25-3.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step7-styled/model-thursday-pink-blonde.jpg",
+              "sha256": "26baf9a35a9b40330a1231f1b3c8437c0aa9048809101230a5257739dbc9d975"
+            },
+            {
+              "file": "steps/step4-photo/00.jpg",
+              "sha256": "470dccbf175a57f50337cc55e896a29a9f66c257f11f0c0a9dacfd5f8281d949"
+            }
+          ],
+          "output": "expected: steps/step9-builds/",
+          "result": "sent back"
+        }
+      ],
+      "open_job": {
+        "step": 9,
+        "agent": "Video Agent",
+        "job_file": "steps/step9-builds/JOB.md",
+        "job": "Build the video in Video Express with the Realistic Consistent Character workflow from the package and the approved model photo. The AI clips never show the product; the real listing photo goes in only as the 1-2 second clean close-up. Every clip is 8 seconds flat; the runner measures each build before Mila sees it. Submit EVERY build, good or bad; the builder never checks her own work.",
+        "needs": [
+          "Video Express in the farm's browser (kept signed in) to build the video"
+        ],
+        "since": "2026-12-17 15:40",
+        "sent_back": [
+          "Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance"
+        ]
+      }
+    }
+  ]
+}

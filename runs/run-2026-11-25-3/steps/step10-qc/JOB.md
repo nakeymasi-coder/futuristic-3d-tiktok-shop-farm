@@ -1,5 +1,5 @@
 # JOB — Step 10: Mila
-Run: run-2026-11-25-3 · rules version 2026-11-26a · opened 2026-12-07 05:11 · posting freeze ON
+Run: run-2026-11-25-3 · rules version 2026-11-26a · opened 2026-12-17 17:41 · posting freeze ON
 
 ## 🔒 HARD RULE: Products only from TikTok Shop Streamer Desktop
 Anything about Glam's products (the showcase, best sellers, stock, listing photos and product sales) comes ONLY from TikTok Shop Streamer Desktop / LIVE Manager, because her regular TikTok can't show those. The one exception is a product's listing photos, which may also come from the product's public TikTok Shop listing page (the shop.tiktok.com product page for that listing ID, no sign-in needed). Her regular TikTok is allowed for trends and general video views. If Streamer Desktop needs a sign-in, the job reports BLOCKED and Glam signs in herself.
@@ -15,11 +15,11 @@ Glam's rule, in her words: "they should hand off automatically to the next agent
 Check every build in the QC handoff folder frame by frame, bottle first, then the lines word for word against the approved script, using your scorecard. Sign your verdict with runner.py mila-sign (PASS or FAIL, covering the exact build files) and drop it in the Glam Claude Handoff folder; only a signed verdict counts. Your PASS covers only the exact builds you were handed.
 
 ## Read these (exact files)
-- steps/step9-builds/C01.mp4  (sha256 4c3c16f7826bafc1…)
-- steps/step9-builds/C02.mp4  (sha256 40d321d4d9e3bccc…)
-- steps/step9-builds/C03.mp4  (sha256 9d68da62d32858d1…)
-- steps/step9-builds/C04.mp4  (sha256 9ccd2714617ff157…)
-- steps/step9-builds/FINAL.mp4  (sha256 fe89750d927f1aa6…)
+- steps/step9-builds/C01.mp4  (sha256 bd667eb6bb7e58a9…)
+- steps/step9-builds/C02.mp4  (sha256 25a7916e340c588f…)
+- steps/step9-builds/C03.mp4  (sha256 76297f966f31e21d…)
+- steps/step9-builds/C04.mp4  (sha256 0fee154ca9680f13…)
+- steps/step9-builds/FINAL.mp4  (sha256 498bd68e9f0571aa…)
 - steps/step6-script/script.md  (sha256 600867d52cb3edd6…)
 - steps/step4-photo/00.jpg  (sha256 470dccbf175a57f5…)
 

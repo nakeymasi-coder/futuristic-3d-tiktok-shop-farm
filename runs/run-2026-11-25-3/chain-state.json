@@ -1,11 +1,11 @@
 {
-  "sig": "[\"agent\", 9, \"Video Agent\", [\"Mila's verdict on file is 'FAIL' \u2014 the build was sent back; the run does not advance\"], \"\"]",
-  "opened_at": "2026-12-17 15:40",
+  "sig": "[\"mila\", 10, \"Mila\", [], \"\"]",
+  "opened_at": "2026-12-17 17:41",
   "last_actor": "Mila",
   "open": {
-    "kind": "agent",
-    "step": 9,
-    "agent": "Video Agent",
-    "to": "Video Agent"
+    "kind": "mila",
+    "step": 10,
+    "agent": "Mila",
+    "to": "Mila"
   }
 }

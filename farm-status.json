@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 16:25",
+  "generated_at": "2026-12-17 16:44",
   "rules_version": "2026-11-26a",
   "freeze": "ON",
   "runs": [
@@ -701,11 +701,11 @@
       "model": "",
       "mode": "",
       "account": "@glamorousgrammyglowup",
-      "headline": "BLOCKED at Step 9 — Video Agent reported BLOCKED: VideoExpress sign-in wall: app.videoexpress.ai/login shows blank Email/Password Log In form, browser profile not signed in; no credentials entered per farm law, no clips built. Mila FAIL fix (C01/C03 to 8s flat, one consistent face/hair/nails/ring matched to Step 7 anchor) still missing — needs Glam to sign in to VideoExpress in the farm browser, then rebuild C01-C04. (2026-12-17 16:25)",
+      "headline": "STOPPED at Step 10 (Checks — Mila (QC owner)) — Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
       "state": "STOPPED",
       "open_step": 10,
       "open_step_name": "Checks — Mila (QC owner)",
-      "needs": "Video Agent reported BLOCKED: VideoExpress sign-in wall: app.videoexpress.ai/login shows blank Email/Password Log In form, browser profile not signed in; no credentials entered per farm law, no clips built. Mila FAIL fix (C01/C03 to 8s flat, one consistent face/hair/nails/ring matched to Step 7 anchor) still missing — needs Glam to sign in to VideoExpress in the farm browser, then rebuild C01-C04.",
+      "needs": "sent back to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
       "owner": "Video Agent",
       "steps": [
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 16:57",
+  "generated_at": "2026-12-17 17:38",
   "rules_version": "2026-11-26a",
   "freeze": "ON",
   "runs": [
@@ -701,11 +701,11 @@
       "model": "",
       "mode": "",
       "account": "@glamorousgrammyglowup",
-      "headline": "BLOCKED at Step 9 — Video Agent reported BLOCKED: time cap reached: claimed at 2026-12-17 16:44, 10-minute cap, nothing handed in (2026-12-17 16:57)",
+      "headline": "STOPPED at Step 10 (Checks — Mila (QC owner)) — Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
       "state": "STOPPED",
       "open_step": 10,
       "open_step_name": "Checks — Mila (QC owner)",
-      "needs": "Video Agent reported BLOCKED: time cap reached: claimed at 2026-12-17 16:44, 10-minute cap, nothing handed in",
+      "needs": "sent back to Video Agent: Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance",
       "owner": "Video Agent",
       "steps": [
         {

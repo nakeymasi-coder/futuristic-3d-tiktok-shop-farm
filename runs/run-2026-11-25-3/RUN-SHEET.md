@@ -112,3 +112,4 @@ HEADLINE: BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mi
 - [2026-12-17 15:39] SUBMIT: Step 10 by Mila — mila-verdict.md
 - [2026-12-17 15:40] CHAIN: Mila → Video Agent (Step 9) — sent back
 - [2026-12-17 11:23] CLAIM: Step 9 by Video Agent (muse_farm-agent-video) — 10-minute cap
+- [2026-12-17 16:25] BLOCKED: Step 9 — Video Agent: VideoExpress sign-in wall: app.videoexpress.ai/login shows blank Email/Password Log In form, browser profile not signed in; no credentials entered per farm law, no clips built. Mila FAIL fix (C01/C03 to 8s flat, one consistent face/hair/nails/ring matched to Step 7 anchor) still missing — needs Glam to sign in to VideoExpress in the farm browser, then rebuild C01-C04.

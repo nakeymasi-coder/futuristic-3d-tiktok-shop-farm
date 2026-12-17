@@ -121,3 +121,6 @@ HEADLINE: BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mi
 - [2026-12-17 17:41] Step 9→10: QC handoff copied EVERY build (7 file(s)) + script + listing photo to farm-qc-handoff/run-2026-11-25-3/.
 - [2026-12-17 17:41] CHAIN: no agent hand-in → Mila (Step 10) — waiting on Mila
 - [2026-12-17 12:57] BLOCKED: Step 9 — Video Agent: time cap reached: claimed at 2026-12-17 17:38, 10-minute cap, nothing handed in
+- [2026-12-17 19:00] Step 10: Mila's verdict collected from the QC handoff — FAIL (checker: Mila).
+- [2026-12-17 19:00] CHAIN: Mila → Video Agent (Step 9) — sent back
+- [2026-12-17 19:00] SUBMIT: Step 10 by Mila — mila-verdict.md

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 08:28",
+  "generated_at": "2026-12-18 08:46",
   "rules_version": "2026-11-26a",
   "jobs": [
     {
@@ -51,7 +51,7 @@
       ],
       "since": "2026-12-17 19:01",
       "sent_back": [
-        "Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance"
+        "clip length check FAILS before Mila — FINAL.mp4 runs 27.2 seconds — every clip is 8 seconds flat and the finished video is 4 clips plus the 1 to 2 second close-up (about 33.5 seconds)"
       ],
       "run_id": "run-2026-11-25-3"
     }

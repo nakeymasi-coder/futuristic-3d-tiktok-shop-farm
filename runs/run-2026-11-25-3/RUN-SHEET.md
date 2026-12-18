@@ -125,3 +125,5 @@ HEADLINE: BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mi
 - [2026-12-17 19:00] CHAIN: Mila → Video Agent (Step 9) — sent back
 - [2026-12-17 19:00] SUBMIT: Step 10 by Mila — mila-verdict.md
 - [2026-12-17 19:01] CHAIN: Mila → Video Agent (Step 9) — sent back
+- [2026-12-18 00:00] BLOCKED report on Step 9 cleared (Video Agent handed in) — was: Video Agent: time cap reached: claimed at 2026-12-17 17:38, 10-minute cap, nothing handed in
+- [2026-12-18 00:00] CLAIM: Step 9 by Video Agent (muse_farm-agent-video) — 10-minute cap

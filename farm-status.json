@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 08:46",
+  "generated_at": "2026-12-18 08:47",
   "rules_version": "2026-11-26a",
   "freeze": "ON",
   "runs": [
@@ -701,11 +701,11 @@
       "model": "",
       "mode": "",
       "account": "@glamorousgrammyglowup",
-      "headline": "BLOCKED at Step 9 — Video Agent reported BLOCKED: time cap reached: claimed at 2026-12-18 08:28, 10-minute cap (2026-12-18 08:46)",
+      "headline": "STOPPED at Step 9 (Build) — clip length check FAILS before Mila — FINAL.mp4 runs 27.2 seconds — every clip is 8 seconds flat and the finished video is 4 clips plus the 1 to 2 second close-up (about 33.5 seconds)",
       "state": "STOPPED",
       "open_step": 9,
       "open_step_name": "Build",
-      "needs": "Video Agent reported BLOCKED: time cap reached: claimed at 2026-12-18 08:28, 10-minute cap",
+      "needs": "sent back to Video Agent: clip length check FAILS before Mila — FINAL.mp4 runs 27.2 seconds — every clip is 8 seconds flat and the finished video is 4 clips plus the 1 to 2 second close-up (about 33.5 seconds)",
       "owner": "Video Agent",
       "steps": [
         {

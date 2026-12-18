@@ -127,3 +127,4 @@ HEADLINE: BLOCKED at Step 10 (Checks — Mila (QC owner)) — new build since Mi
 - [2026-12-17 19:01] CHAIN: Mila → Video Agent (Step 9) — sent back
 - [2026-12-18 00:00] BLOCKED report on Step 9 cleared (Video Agent handed in) — was: Video Agent: time cap reached: claimed at 2026-12-17 17:38, 10-minute cap, nothing handed in
 - [2026-12-18 00:00] CLAIM: Step 9 by Video Agent (muse_farm-agent-video) — 10-minute cap
+- [2026-12-18 00:01] BLOCKED: Step 9 — Video Agent: Mila signed Step 10 FAIL 2026-12-17 19:00 UTC requires a new credit-costing VideoExpress rebuild (face drift C03/C04 worst vs Step 7 anchor; dead air 6.87-8.89s and 20.88-24.14s). Glam's earlier Dec 17 approval covered the prior rebuild, not clearly this exact new rebuild, and her timing choice for this redo is not recorded. No render started. Needs Glam's explicit go-ahead for this exact rebuild (flagged clips only, in her Chrome per her Dec 17 browser choice). Freeze ON, nothing posted.

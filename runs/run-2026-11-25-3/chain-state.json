@@ -1,11 +1,11 @@
 {
-  "sig": "[\"agent\", 9, \"Video Agent\", [\"clip length check FAILS before Mila \u2014 FINAL.mp4 runs 27.2 seconds \u2014 every clip is 8 seconds flat and the finished video is 4 clips plus the 1 to 2 second close-up (about 33.5 seconds)\"], \"\"]",
-  "opened_at": "2026-12-18 08:48",
+  "sig": "[\"mila\", 10, \"Mila\", [], \"\"]",
+  "opened_at": "2026-12-18 08:52",
   "last_actor": "Video Agent",
   "open": {
-    "kind": "agent",
-    "step": 9,
-    "agent": "Video Agent",
-    "to": "Video Agent"
+    "kind": "mila",
+    "step": 10,
+    "agent": "Mila",
+    "to": "Mila"
   }
 }

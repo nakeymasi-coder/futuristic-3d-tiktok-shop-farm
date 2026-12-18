@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 08:47",
+  "generated_at": "2026-12-18 08:48",
   "rules_version": "2026-11-26a",
   "jobs": [
     {
@@ -49,7 +49,7 @@
       "needs": [
         "Video Express in the farm's browser (kept signed in) to build the video"
       ],
-      "since": "2026-12-17 19:01",
+      "since": "2026-12-18 08:48",
       "sent_back": [
         "clip length check FAILS before Mila — FINAL.mp4 runs 27.2 seconds — every clip is 8 seconds flat and the finished video is 4 clips plus the 1 to 2 second close-up (about 33.5 seconds)"
       ],

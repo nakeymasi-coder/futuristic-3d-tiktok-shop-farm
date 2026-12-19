@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18 08:53 EST",
+  "generated_at": "2026-12-19 08:49 EST",
   "source": "TikTok Shop Streamer Desktop showcase",
   "account": "@glamorousgrammyglowup",
-  "complete": true,
+  "complete": false,
   "count": 249,
-  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Full sweep 2026-12-18: pages 1-13, showcase total shown as 249. No new image_urls captured this run (not readily visible in list view; time cap); previously captured image_urls preserved by listing_id. Product names preserved from prior capture by listing_id where the listing already existed (list view truncates long names); price and in_stock refreshed from today's list view.",
+  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-19: pages 1-4 of 13 refreshed (80 products) inside the 5-minute cap; showcase total shown as 249. Remaining products carried over from the 2026-12-18 complete sweep (price/in_stock as of that date) rather than dropped. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
   "products": [
     {
       "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
@@ -47,7 +47,7 @@
       "image_urls": []
     },
     {
-      "name": "9x7 Glueless Synthetic C-Part Layered Wig, Wear and Go Lace Front Straight Wig Pre Plucked Pre Cut T",
+      "name": "9x7 Glueless Synthetic C‑Part Layered Wig, Wear and Go Lace Front Straight Wig Pre Plucked Pre Cut Tiny Knots#blackfriday",
       "price": "$47.90",
       "sold": "",
       "in_stock": true,
@@ -105,7 +105,7 @@
     },
     {
       "name": "BLUNIQUE Waffle Texture Electric Heated Blanket, Fast Heating Flannel and Sherpa Blanket with 6 Heat Levels, 1–10Hour Auto Shut-Off, ETL Certified, Machine Washable, Christmas Gift for Women and Mom Wearable Heated Blanket Home",
-      "price": "$37.80",
+      "price": "$40.74",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731940456536248990",
@@ -113,7 +113,7 @@
     },
     {
       "name": "Jordan 1 Retro High OG Love Letter Men's DZ5485-201 & GS FD1437-201 New Sneakers",
-      "price": "$114.97",
+      "price": "$124.97",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732561417714635479",
@@ -152,7 +152,7 @@
       "image_urls": []
     },
     {
-      "name": "Multifunctional Large-Capacity Plastic Rolling Storage Cart with Layered Shelf Racks - Countertop Kitchen Organizer, Accessory Storage Rack, Bedroom Organizer Furniture, Home Goods Solution,thanksgiving,christmas",
+      "name": "Multifunctional Large-Capacity Plastic Rolling Storage Utility Cart with Layered Shelf Racks - House Organizers, Decor Kitchen Accessories, Apartment Accessories, Bedroom Decor, Countertop Storage Solution, Holiday Organization for Thanksgiving Christmas",
       "price": "$19.49",
       "sold": "",
       "in_stock": true,
@@ -168,7 +168,7 @@
       "image_urls": []
     },
     {
-      "name": "3/6-Pack Life-Changing Rustproof Shower Caddy, Effortless No-Drill Wall Shelves wit",
+      "name": "3/6-Pack Life-Changing Rustproof Shower Caddy, Effortless No-Drill Wall Shelves with Soap Holder, End Bathroom Clutter for Good, Multi-use Kitchen & Home Storage",
       "price": "$17.98",
       "sold": "",
       "in_stock": true,
@@ -334,7 +334,7 @@
       "image_urls": []
     },
     {
-      "name": "Snullo Men's Regular Fit Waterproof Heated Coat - Long Sleeve Fashion Zip Top, Included Battery Pack, 9 Heating Zones, Independent Switch, 3 Adjustable Heat Levels, for Outdoor Work, Christmas Gifts for Dad,christmas gift ideas",
+      "name": "Snullo Men's Regular Fit Waterproof Heated Coat, Mens Clothing, Long Sleeve Fashion Zip Top, Included Battery Pack, 9 Heating Zones, Independent Switch, 3 Adjustable Heat Levels, for Outdoor Work, Dad Presents, Boyfriend Gifts Ideas, Gift Ideas Christmas",
       "price": "$39.12",
       "sold": "",
       "in_stock": true,
@@ -367,7 +367,7 @@
     },
     {
       "name": "AUKFA Electric Heated Blanket Throw - 220 gsm Flannel Sherpa Polyester, Full Twin Size (62*84in), 6 Heat Levels, 8-Hour Auto-Off Timer, Fast Heating, Customizable Warmth, 90w Low Power, Household Items for Girls & Boys, Blankets for Chairs, Home Appliance",
-      "price": "$39.32",
+      "price": "$30.69",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730376304420753539",
@@ -592,7 +592,7 @@
     },
     {
       "name": "Women's Plus-Size Warm Fleece-Lined Low-Top Sneakers, Lowtop Casual Sneakers, Casual Lifestyle Sneakers, Casual Shoes for Fall & Winter, Comfortable for Indoor and Outdoor Wear, Winter Shoes",
-      "price": "$14.23",
+      "price": "$13.76",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731606094029557804",
@@ -631,7 +631,7 @@
       "image_urls": []
     },
     {
-      "name": "Women's Plus Size Ribbed 2-Piece Loungewear Set - Casual Chic Style Long Sleeve Side Slit Tunic Top & Wide Leg Pants, Comfortable Fit Elegant Womenswear,christmas",
+      "name": "Women's Plus Size Ribbed 2-Piece Pajama Set, Matching Long Sleeve Side Slit Tunic Top & Wide Leg Trouser, Casual Chic Elegant Loungewear, Comfortable Fit Women's Pajamas Set for Christmas",
       "price": "$9.99",
       "sold": "",
       "in_stock": true,

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19 08:49 EST",
+  "generated_at": "2026-12-20 08:48 EST",
   "source": "TikTok Shop Streamer Desktop showcase",
   "account": "@glamorousgrammyglowup",
   "complete": false,
   "count": 249,
-  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-19: pages 1-4 of 13 refreshed (80 products) inside the 5-minute cap; showcase total shown as 249. Remaining products carried over from the 2026-12-18 complete sweep (price/in_stock as of that date) rather than dropped. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
+  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-20: page 1 of 13 refreshed (20 products) inside the 5-minute cap; showcase total shown as 249 products. Page 1 listing IDs/order unchanged from 2026-12-19; price updates: 1732685123363246600 $12.99->$13.99, 1732154136758554635 $21.99->$22.68. Remaining products carried over from the 2026-12-19 file (pages 1-4 refreshed that day, rest from 2026-12-18 complete sweep) rather than dropped. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
   "products": [
     {
       "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
@@ -129,7 +129,7 @@
     },
     {
       "name": "Decorative Pad Set Cushion Covers, 4-Piece 18x18 in, Suitable for Sofa Beds, Living Rooms, Country-Style Interiors",
-      "price": "$12.99",
+      "price": "$13.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732685123363246600",
@@ -177,7 +177,7 @@
     },
     {
       "name": "Ktaxon 1.8L Glass Electric Kettle Water Heater - 1200W Power, 120V 50-60Hz, 304 Steel Heating, 7 LED Lights, Auto Shut-Off, Boil-Dry Protection, 360° Easy Docking Kitchen Countertop Tea & Coffee Pot (Walmart Same Item),thanksgiving hosting ideas",
-      "price": "$21.99",
+      "price": "$22.68",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732154136758554635",

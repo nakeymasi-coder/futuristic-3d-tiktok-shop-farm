@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21 08:54 EST",
+  "generated_at": "2026-12-22 08:47 EST",
   "source": "TikTok Shop Streamer Desktop showcase",
   "account": "@glamorousgrammyglowup",
   "complete": false,
   "count": 249,
-  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-21: browser captured pages 1-7 of 13 inside the cap (site total still 249 products); 64 captured rows matched existing listing IDs and their price/in_stock were refreshed (19 price changes: 1731004547250425888 $47.90->$48.14; 1732312950897611691 $29.83->$29.98; 1732465704566493250 $31.42->$31.58; 1732154136758554635 $22.68->$22.79; 1732453017045406337 $28.56->$28.70; 1731361489753707433 $51.89->$39.99; 1729639377700950156 $39.12->$41.51; 1732380211790713513 $11.93->$11.99; 1731510192454800297 $61.63->$66.99; 1732692213428556636 $13.22->$13.29; 1730469330474144146 $29.83->$29.98; 1732437378430637019 $48.25->$87.29; 1729610943386980595 $43.37->$43.59; 1729551073277678119 $29.69->$29.99; 1731196136957973037 $14.99->$14.89; 1729573993004044562 $93.61->$94.08; 1729603585553306508 $13.10->$13.16; 1730767123058823705 $15.30->$15.38; 1731500193265521325 $52.39->$56.95; 1 stock changes: 1732063572388712455 False->True). Captured rows whose listing IDs are not in the saved list (mostly variant-level rows for the same Anua/medicube sets) were NOT added, since the site total remains 249. Display names captured for the first 40 rows conflicted with the saved names for the same listing IDs/prices, so saved full names were kept rather than overwritten with truncated conflicting names. Remaining products carried over from the 2026-12-20 file. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
+  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-22: browser viewed pages 1-5 of 13 inside the 5-minute cap (site total still 249 products, account @glamorousgrammyglowup verified); only rows 81-100 were transcribed verifiably in the return, so only those 20 matched rows had price/in_stock refreshed (5 price changes: 1731196136957973037 $14.89->$14.99; 1731799533722243629 $13.02->$13.09; 1729775880291586246 $21.77->$21.87; 1731609735633277126 $27.21->$27.34; 1729387461545071522 $27.99->$37.99; 0 stock changes: none). Unmatched captured IDs not added: none. Remaining products carried over from the 2026-12-21 file. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
   "products": [
     {
       "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
@@ -947,7 +947,7 @@
     },
     {
       "name": "Kind Patches | Energy Patches Extra Strong｜30 Energy Patches: natural ingredient, caffeine and red ginseng, vegan, 1 month pack",
-      "price": "$14.89",
+      "price": "$14.99",
       "sold": "",
       "in_stock": false,
       "listing_id": "1731196136957973037",
@@ -1032,7 +1032,7 @@
     },
     {
       "name": "Kind Patches, 30-Day Berberine Patches, Berberine, Support Metabolism, Cinnamon Extract, 1 Month Supply",
-      "price": "$13.02",
+      "price": "$13.09",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731799533722243629",
@@ -1040,7 +1040,7 @@
     },
     {
       "name": "HSIA Enchante Full Coverage Floral Lace Unlined Plus Size Mesh Cup Comfort Non-padded Underwire Minimizer Bra",
-      "price": "$21.77",
+      "price": "$21.87",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729775880291586246",
@@ -1088,7 +1088,7 @@
     },
     {
       "name": "HSIA Cool Cardi Comfort Bra Plus Size Underwire Non-padded Ice Silk Bra Smoothing Wide Strap Full Coverage Summer Bra for Big Busted Women Unlined Minimizer BraT-shirt Bra Cooling Bra",
-      "price": "$27.21",
+      "price": "$27.34",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731609735633277126",
@@ -1104,7 +1104,7 @@
     },
     {
       "name": "Kalon Women's 6-Pack Printed Socks Set - Polyester-Cotton-Spandex-Nylon Blend, Stretchy, Ribbed Stay-Put Fit, Above-the-Calf/All Over Print Knee-High, Graphic Patterns, Christmas Stocking Stuffers, Winter Accessories",
-      "price": "$27.99",
+      "price": "$37.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729387461545071522",

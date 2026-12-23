@@ -1,11 +1,11 @@
 {
-  "sig": "[\"mila\", 10, \"Mila\", [], \"\"]",
-  "opened_at": "2026-12-18 08:52",
-  "last_actor": "Video Agent",
+  "sig": "[\"agent\", 9, \"Video Agent\", [\"Mila's verdict on file is 'FAIL' \u2014 the build was sent back; the run does not advance\"], \"79efcad745251d6b94e9bf55859c577c9668ebd03fe8f8816bd60cae68b0e58b\"]",
+  "opened_at": "2026-12-23 17:04",
+  "last_actor": "Mila",
   "open": {
-    "kind": "mila",
-    "step": 10,
-    "agent": "Mila",
-    "to": "Mila"
+    "kind": "agent",
+    "step": 9,
+    "agent": "Video Agent",
+    "to": "Video Agent"
   }
 }

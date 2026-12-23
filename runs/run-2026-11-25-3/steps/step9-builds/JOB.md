@@ -1,9 +1,9 @@
 ## ⚠ SENT BACK — fix these, then submit again
 
-- clip length check FAILS before Mila — FINAL.mp4 runs 27.2 seconds — every clip is 8 seconds flat and the finished video is 4 clips plus the 1 to 2 second close-up (about 33.5 seconds)
+- Mila's verdict on file is 'FAIL' — the build was sent back; the run does not advance
 
 # JOB — Step 9: Video Agent
-Run: run-2026-11-25-3 · rules version 2026-11-26a · opened 2026-12-18 08:48 · posting freeze ON
+Run: run-2026-11-25-3 · rules version 2026-11-26a · opened 2026-12-23 17:04 · posting freeze ON
 
 ## 🔒 HARD RULE: Products only from TikTok Shop Streamer Desktop
 Anything about Glam's products (the showcase, best sellers, stock, listing photos and product sales) comes ONLY from TikTok Shop Streamer Desktop / LIVE Manager, because her regular TikTok can't show those. The one exception is a product's listing photos, which may also come from the product's public TikTok Shop listing page (the shop.tiktok.com product page for that listing ID, no sign-in needed). Her regular TikTok is allowed for trends and general video views. If Streamer Desktop needs a sign-in, the job reports BLOCKED and Glam signs in herself.

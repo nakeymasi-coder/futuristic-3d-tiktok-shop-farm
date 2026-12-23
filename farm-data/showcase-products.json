@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22 08:47 EST",
+  "generated_at": "2026-12-23 08:45 EST",
   "source": "TikTok Shop Streamer Desktop showcase",
   "account": "@glamorousgrammyglowup",
   "complete": false,
   "count": 249,
-  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-22: browser viewed pages 1-5 of 13 inside the 5-minute cap (site total still 249 products, account @glamorousgrammyglowup verified); only rows 81-100 were transcribed verifiably in the return, so only those 20 matched rows had price/in_stock refreshed (5 price changes: 1731196136957973037 $14.89->$14.99; 1731799533722243629 $13.02->$13.09; 1729775880291586246 $21.77->$21.87; 1731609735633277126 $27.21->$27.34; 1729387461545071522 $27.99->$37.99; 0 stock changes: none). Unmatched captured IDs not added: none. Remaining products carried over from the 2026-12-21 file. No new image_urls captured this run (not readily visible in list view); previously captured image_urls preserved by listing_id.",
+  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-23: browser verified account @glamorousgrammyglowup, site total 249 products / 13 pages, page 1 (20 rows) transcribed verifiably inside the 5-minute cap; those 20 rows refreshed/added (changes: 1729489027529937443 $82.79->$82.79 stock True->True; 1731940456536248990 $40.74->$40.74 stock True->True; 1732328077273108526 $55.99->$55.99 stock True->True; 1732352348508099288 $17.98->$17.98 stock True->True; added IDs: none). Remaining products carried over from the 2026-12-22 file. No new image_urls captured this run (not directly visible in list view); previously captured image_urls preserved by listing_id (12 products have image_urls).",
   "products": [
     {
       "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
@@ -39,7 +39,7 @@
       "image_urls": []
     },
     {
-      "name": "2026 Android 16 Tablet-All in 1, Tablet Gift Bundle with Keyboard, Mouse, Stylus, Case & STICKERS for DIY, Ideal Halloween & Christmas Gift, Easy Setup for Family, Portable for Travel Entertainment",
+      "name": "【TechFinds】2027 Android 16 Tablet All-in-One Bundle with Keyboard, Mouse, Stylus, Case & DIY Stickers, New Year Gift for Family, Easy Setup, Portable for Travel & Entertainment",
       "price": "$82.79",
       "sold": "",
       "in_stock": true,
@@ -104,7 +104,7 @@
       "image_urls": []
     },
     {
-      "name": "BLUNIQUE Waffle Texture Electric Heated Blanket, Fast Heating Flannel and Sherpa Blanket with 6 Heat Levels, 1–10Hour Auto Shut-Off, ETL Certified, Machine Washable, Christmas Gift for Women and Mom Wearable Heated Blanket Home",
+      "name": "【Delivered in 3 days】BLUNIQUE Waffle Texture Electric Heated Blanket, Fast Heating Flannel and Sherpa Blanket with 6 Heat Levels, 1–10Hour Auto Shut-Off, ETL Certified, Machine Washable, Christmas Gift for Women and Mom Wearable Heated Blanket Home",
       "price": "$40.74",
       "sold": "",
       "in_stock": true,
@@ -160,7 +160,7 @@
       "image_urls": []
     },
     {
-      "name": "Costoffs Modern 6/7-Layer Veneer Wood Floor Standing Bookshelf - Rustic Office/Apartment Furniture, Adjustable Open Shelves, Open Top, 22lb Per Shelf, Raised Base, Space-Saving, Room Decor, Household Items, 63\" Tall Display",
+      "name": "【New Year Upgrade】Costoffs Modern 6/7-Layer Veneer Wood Floor Standing Bookshelf - Rustic Office/Apartment Furniture, Adjustable Open Shelves, Open Top, 22lb Per Shelf, Raised Base, Space-Saving, Room Decor, Household Items, 63\" Tall Display",
       "price": "$55.99",
       "sold": "",
       "in_stock": true,
@@ -168,7 +168,7 @@
       "image_urls": []
     },
     {
-      "name": "3/6-Pack Life-Changing Rustproof Shower Caddy, Effortless No-Drill Wall Shelves with Soap Holder, End Bathroom Clutter for Good, Multi-use Kitchen & Home Storage",
+      "name": "【Christmas Gift】 3/6-Pack Life-Changing Rustproof Shower Caddy, Effortless No-Drill Wall Shelves with Soap Holder, End Bathroom Clutter for Good, Multi-use Kitchen & Home Storage",
       "price": "$17.98",
       "sold": "",
       "in_stock": true,

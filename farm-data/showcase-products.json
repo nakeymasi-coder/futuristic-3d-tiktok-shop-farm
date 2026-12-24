@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23 08:45 EST",
+  "generated_at": "2026-12-24 08:46 EST",
   "source": "TikTok Shop Streamer Desktop showcase",
   "account": "@glamorousgrammyglowup",
   "complete": false,
-  "count": 249,
-  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-23: browser verified account @glamorousgrammyglowup, site total 249 products / 13 pages, page 1 (20 rows) transcribed verifiably inside the 5-minute cap; those 20 rows refreshed/added (changes: 1729489027529937443 $82.79->$82.79 stock True->True; 1731940456536248990 $40.74->$40.74 stock True->True; 1732328077273108526 $55.99->$55.99 stock True->True; 1732352348508099288 $17.98->$17.98 stock True->True; added IDs: none). Remaining products carried over from the 2026-12-22 file. No new image_urls captured this run (not directly visible in list view); previously captured image_urls preserved by listing_id (12 products have image_urls).",
+  "count": 268,
+  "notes": "The showcase list page does not display sold counts, so sold is blank for every product. Partial sweep 2026-12-24 within 5-minute cap: account verified @glamorousgrammyglowup, site total 249 products / 13 pages; pages 1-5 (100 rows) transcribed and refreshed (price/stock updated, fuller prior names and image_urls preserved by listing_id; 19 new listing IDs added with names as displayed/truncated in list view). Pages 6-13 not transcribed; remaining products carried over from 2026-12-23 file, so file count exceeds site total until a complete sweep reconciles removals. No new image_urls captured (not directly visible/copyable in list view); previously captured image_urls preserved.",
   "products": [
     {
       "name": "Women's Nontoxic 2-Piece Turmeric Facial Cleanser Gift-Ready Duo - Kojic Acid Mousse, Turmeric Bar Soap, Alcohol Free Summer Daily Facial Cleanser for All Skin Types, Brightening Moisturizing Cleansing, Acne Clearing Products, Self Care Products",
@@ -129,7 +129,7 @@
     },
     {
       "name": "Decorative Pad Set Cushion Covers, 4-Piece 18x18 in, Suitable for Sofa Beds, Living Rooms, Country-Style Interiors",
-      "price": "$13.99",
+      "price": "$10.44",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732685123363246600",
@@ -137,7 +137,7 @@
     },
     {
       "name": "Women's fleece lined work pants, thick corduroy wide leg casual pants, high waist drawstring loose pants with large practical pockets, warm winter streetwear casual pants, trendy loose pants for autumn and winter",
-      "price": "$26.99",
+      "price": "$29.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732688947865489721",
@@ -161,7 +161,7 @@
     },
     {
       "name": "【New Year Upgrade】Costoffs Modern 6/7-Layer Veneer Wood Floor Standing Bookshelf - Rustic Office/Apartment Furniture, Adjustable Open Shelves, Open Top, 22lb Per Shelf, Raised Base, Space-Saving, Room Decor, Household Items, 63\" Tall Display",
-      "price": "$55.99",
+      "price": "$54.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732328077273108526",
@@ -279,7 +279,7 @@
     },
     {
       "name": "Women's Fleece-Lined Corduroy High-Waist Wide Leg Sweatpants - Adjustable Drawstring Baggy Women's Sports Joggers, Thick Warm for Cold Weather, Large Functional Pockets, Trending Clothes, Streetwear Stylish Sports Bottoms, Christmas Wishlist Inspo",
-      "price": "$17.99",
+      "price": "$27.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732688934589993005",
@@ -367,7 +367,7 @@
     },
     {
       "name": "AUKFA Electric Heated Blanket Throw - 220 gsm Flannel Sherpa Polyester, Full Twin Size (62*84in), 6 Heat Levels, 8-Hour Auto-Off Timer, Fast Heating, Customizable Warmth, 90w Low Power, Household Items for Girls & Boys, Blankets for Chairs, Home Appliance",
-      "price": "$30.69",
+      "price": "$39.32",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730376304420753539",
@@ -407,7 +407,7 @@
     },
     {
       "name": "Yaheetech 2Pcs Pre-Lit Outdoor Christmas Trees with Warm White LEDs Each, Battery Operated with Timer, Pinecones, Berries & Eucalyptus Leaves, Metal Stakes for Lawn, Porch & Planter Decor",
-      "price": "$84.99",
+      "price": "$109.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732593546125939011",
@@ -431,211 +431,170 @@
     },
     {
       "name": "EVELLYHOOTD Sohochic Women's Ankle 100% Genuine Leather Cow Hide Bootie - Cozy Suede Outer, Fluffy Fur Lined, Warm Round Toe Slip-On Footwear, Black Shoes for Women, Leopard Shoes for Women, Autumn Winter Outdoors,christmas",
-      "price": "$29.99",
+      "price": "$27.98",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729551073277678119",
       "image_urls": []
     },
     {
-      "name": "Women's Basic High-Waist Thermal Ankle Leggings - Fleece-Lined, Fake Sheer, Tummy Control Shaping Tights with Push-Up, High-Stretch Reinforced Gusset Crotch, Slip-Resistant Fit, Skin-Tone Base, Compatible with Jackets Puffer Fabric,christmas gift ideas",
-      "price": "$9.99",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1732688629696533320",
-      "image_urls": []
-    },
-    {
-      "name": "ALEADER Women's Classic Waterproof Down Snow Boots, Soft Lace-Up Buckle Footwear, Warm Insulated Non-Slip Mid-Calf Outdoor Boots for Cold Snowy Weather, Women Gifts Christmas Wishlist Inspo",
-      "price": "$53.59",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1729579932037452568",
-      "image_urls": []
-    },
-    {
-      "name": "10 Ft Halloween Inflatables Outdoor Decorations，Halloween Inflatable Carriage with Build-in LEDs Halloween Blow Up for Yard, Halloween Party Decoration Halloween Decor Outside",
-      "price": "$36.79",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1731990071853617159",
-      "image_urls": []
-    },
-    {
-      "name": "GOOSH 7.5 FT Christmas Inflatable Monster Truck Festive Party Supply, Scary Holiday Decor with Santa Claus, Presents, Built-in Lights, Outdoor Indoor Decorative Party Decoration Supplies for Yard Garden Lawn,christmas decor",
-      "price": "$69.99",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1729720977930162873",
-      "image_urls": []
-    },
-    {
-      "name": "Pearl Glitter Eyeshadow Pencil Cosmetic Set Matte Waterproof Sweatproof Non Fading Colorful Glossy Eyeliner Pens Easy To Apply Long Lasting Natural Makeup",
-      "price": "$12.66",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1730999726820332296",
-      "image_urls": []
-    },
-    {
-      "name": "Classic Horror Movie Poster Print Flannel Nap & Decorative Blanket - Iconic Vintage Cult Cinema Design, Ultra Soft Plush, Warm, Cozy, Breathable, Lightweight, Anti-Pilling, Multi-Size, Indoor/Outdoor Throw - Ideal for Movie Nights, Halloween Gifting, Hall",
-      "price": "$13.65",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1732443251331731601",
-      "image_urls": []
-    },
-    {
-      "name": "NO.1 BTLLSSH False Eyelashes 18mm 3 Styles 27 Pair PACK Mix Cross Natural Look Luxury Volume Faux Mink Lashes Reusable Strip Lashes, Mulitpack Makeup Cosmetic",
-      "price": "$16.99",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1731295017147666576",
-      "image_urls": []
-    },
-    {
-      "name": "Women's Winter Thickened Down Jacket Warm Long Puffer Coat Fleece Lined Parka Outerwear with Faux Fur Hood Tops Womenswear Long Sleeve",
-      "price": "$46.99",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1732547837030667258",
-      "image_urls": []
-    },
-    {
-      "name": "2027 New Winter Women's Snow Boots Insulated Waterproof Winter Boots for Women Warm Fur Lined Booties High heeled Snow Boots Lace Up Mid Calf Design Faux Fur Cozy Warm Black Furboots Walking Shoes",
-      "price": "$19.98",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1732138464626512591",
-      "image_urls": []
-    },
-    {
-      "name": "Women’s retro fleece pants—mid-rise design, stretchy fabric, relaxed fit, suitable for autumn/winter streetwear; athletic casual long pants with an adjustable drawstring waistband.",
-      "price": "$12.80",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1732612101565944028",
-      "image_urls": []
-    },
-    {
-      "name": "Women's Christian Clothing Oversized Boxy Hoodie Sweatshirt - \"God Is Good All Time\" Quote, 50%Cotton 50%Polyester, Soft Breathable Long-Sleeve Loose Pullover, Fall Winter Minimalist Outdoor Women's Clothes",
-      "price": "$19.90",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1732728997764829721",
-      "image_urls": []
-    },
-    {
-      "name": "Women's Waterproof Cold-Proof Winter Snow Boots - Soft Suede, Warm Fur-Lined Platform Walking Shoes with Anti-Slip Sole, Lace + Velcro Closure, Multi-Size Winter Gear for Adventure & Everyday Use,gift ideas",
+      "name": "Costoffs 2 Tier Folding Stackable Storage Bin with Lids, Closet Organizer Storage Box with Doors, Pl",
       "price": "$19.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1732606376783483533",
+      "listing_id": "1732328741149889315",
+      "image_urls": []
+    },
+    {
+      "name": "Merry Christmas Gift Box: 6-Piece Luxe Gold Set, Includes Gold Bracelet Watch, Necklace, Ring, Earri",
+      "price": "$19.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732640449982927386",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Cotton Loose Fit Casual Blouse with Side Buttons, 3/4 Sleeves Tunic Top Fall Winter Vintage",
+      "price": "$29.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732679470922896002",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Fleece-Lined Corduroy High-Waist Wide Leg Sweatpants - Adjustable Drawstring Baggy Women's S",
+      "price": "$27.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732688799253139730",
+      "image_urls": []
+    },
+    {
+      "name": "【New Style】Women's Casual Leopard Print Loose Fit Pantsuit, Elegant Buttoned Notched Collar Blazer S",
+      "price": "$12.50",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732063406644924935",
+      "image_urls": []
+    },
+    {
+      "name": "Dreame G10 Pro Cordless Wet Dry Vacuum, Upgraded Deep Cleaning for Hard Floors, Edge-to-Edge Cleanin",
+      "price": "$79.98",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732521900554707568",
+      "image_urls": []
+    },
+    {
+      "name": "【US Local】7.5FT Artificial Christmas Tree with Red Berries & Pine Cones - Classic Green Tree for Hom",
+      "price": "$16.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732607120902758807",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Wide Calf Knee High Boots - Winter Warm Lining, Comfortable Square Toe, Low Block Heel, Lace",
+      "price": "$39.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732587990951985489",
       "image_urls": []
     },
     {
       "name": "4 Pack Women's Fleece Lined High Waist Leggings, Tummy Control Butt Lift Winter Yoga Pants with Pockets, Stretchy Warm Thermal, Black Grey Red Blue",
-      "price": "$28.99",
+      "price": "$59.99",
       "sold": "",
       "in_stock": false,
       "listing_id": "1732521807123353987",
       "image_urls": []
     },
     {
-      "name": "IcyMe Ice Roller & Jade Gua Sha Set - BAIMEI Beauty Instrument, Facial Care Tools for At Home Facial, Reduces Puffy Skin, Skincare Gifts for Women,thanksgiving,christmas",
-      "price": "$10.96",
+      "name": "Women's Wide Calf Knee High Boots Model 414 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$37.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1729443009278612190",
-      "image_urls": [
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/19f210147716403188001e6ed91ce462~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": false
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/214e7b258e1c4e118051f371cde4949d~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": true
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/83948513d04c49eab340fa39edd3f9b6~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": true
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/963aa2b785f24abf8391b391bd2700f6~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": true
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/db4309f6c83d4126b5eae9597c5df025~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": false
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ae13ed1429cc454e886d0e30ca6bcfe0~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": false
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5e4b9e19982d40ac9779639dc1380ce8~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": true
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/19a178c877ca4fc5857a94d6c197a77e~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": false
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/674737cd5c9a4b18ad1812c1e86c02b8~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": false
-        },
-        {
-          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/eb7391c331f24b8d992b44e34bc74a4c~tplv-fhlh96nyum-crop-jpeg:800:800.jpeg?dr=12189&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
-          "shows_person": false
-        }
-      ]
-    },
-    {
-      "name": "Women's Plus-Size Warm Fleece-Lined Low-Top Sneakers, Lowtop Casual Sneakers, Casual Lifestyle Sneakers, Casual Shoes for Fall & Winter, Comfortable for Indoor and Outdoor Wear, Winter Shoes",
-      "price": "$13.76",
-      "sold": "",
-      "in_stock": true,
-      "listing_id": "1731606094029557804",
+      "listing_id": "1732587931130954069",
       "image_urls": []
     },
     {
-      "name": "[Full 12 Black Slay Girl Zodiac Team] Black Slay Girl Hoodie, Astrology Hoodie for Women, Black Girl Zodiac Graphic Hoodie, Cute Astrology Gift, Horoscope Pullover, Zodiac Sign Apparel, Birthday Gift for Astrology Lovers, Pink Brown Hoodie - TrendWear USA",
-      "price": "$24.40",
+      "name": "Women's Wide Calf Knee High Boots Model 411 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$35.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1732721448563413990",
+      "listing_id": "1732587779931295964",
       "image_urls": []
     },
     {
-      "name": "Stylish Leopard Print Crew Neck Sweatshirt - Fashion Sweatshirts for Women - Soft, Casual, Warm, and Cozy Winter and Fall Clothing for Ladies",
-      "price": "$9.94",
+      "name": "Women's Wide Calf Knee High Boots Model 406 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$24.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1731934410671428265",
+      "listing_id": "1732587722625151373",
       "image_urls": []
     },
     {
-      "name": "67in Aluminium Alloy Adjustable Camera & Mobile Phone Tripod Stand - Portable Metal Telescopic Stick, Wireless Bluetooth Remote Control, Rotating Stabilizing Mount, Detachable Universal Fit for iPhone/Android Smartphones & Devices (Home, Travel)",
-      "price": "$12.60",
+      "name": "Women's Wide Calf Knee High Boots Model 404 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$35.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1731607363457880234",
+      "listing_id": "1732587690437645013",
       "image_urls": []
     },
     {
-      "name": "Gia Women's 2-Piece Athletic Hooded Sweatsuit Set, Cozy Soft Reversible Adjustable Lightweight Loose-Fit Plus Size Oversized Hoodie & Jogger Lounge Outfit, Fall Casual Travel Airport Wear, women sweatsuit sets",
-      "price": "$9.88",
+      "name": "Women's Wide Calf Knee High Boots Model 401 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$29.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1729534611204248735",
+      "listing_id": "1732587639396078137",
       "image_urls": []
     },
     {
-      "name": "Women's Plus Size Ribbed 2-Piece Pajama Set, Matching Long Sleeve Side Slit Tunic Top & Wide Leg Trouser, Casual Chic Elegant Loungewear, Comfortable Fit Women's Pajamas Set for Christmas",
-      "price": "$9.99",
+      "name": "Women's Wide Calf Knee High Boots Model 410 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$42.99",
       "sold": "",
       "in_stock": true,
-      "listing_id": "1732736172584571039",
+      "listing_id": "1732587579635728664",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Wide Calf Knee High Boots Model 409 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$37.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732587530259497619",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Wide Calf Knee High Boots Model 408 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$35.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732587490539766377",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Wide Calf Knee High Boots Model 407 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$32.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732587429598319332",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Wide Calf Knee High Boots Model 405 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$37.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732587390490861578",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Wide Calf Knee High Boots Model 402 Winter Warm Comfortable Square Toe Low Block Heel Boots",
+      "price": "$29.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732587339595354422",
       "image_urls": []
     },
     {
@@ -685,7 +644,7 @@
     },
     {
       "name": "e.l.f. Power Grip Dewy Setting Spray - Bi-Phase Long-Lasting Makeup Spray, 5% Aloe + Hyaluronic Acid, Fine Mist, Non-Sticky 27.7 oz (80 mL)",
-      "price": "$11.00",
+      "price": "$11",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729456750029672739",
@@ -693,7 +652,7 @@
     },
     {
       "name": "e.l.f. Glow Reviver Lip Oil, Nourishing Lip Oil High-Gloss Finish 0.25 oz (7.6 mL)",
-      "price": "$9.00",
+      "price": "$9",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729407202568147235",
@@ -709,7 +668,7 @@
     },
     {
       "name": "Sweetcrispy Closet Storage Cabinet - Stable Solid-Color Wood Cupboard with 4-Section Clever Storage, Large Compartment, Metal Handles, Premium Craftsmanship, Quick Setup, 40min Assembly Required, for Clothing, CDs, Books in Living Room, Hallways",
-      "price": "$133.70",
+      "price": "$145.33",
       "sold": "",
       "in_stock": true,
       "listing_id": "1732280093950709773",
@@ -717,9 +676,9 @@
     },
     {
       "name": "Sweetcrispy S-Shoe Rack Organizer - 6/8-Tier, 24/32-Capacity, Sturdy Metal Frame, Black & White Plastic Panels, Side Hooks, Waterproof, Durable Reinforced, Easy Installation, Storage Organization, House Organizers, Apartment Accessories, for Entryways",
-      "price": "$28.68",
+      "price": "$28.82",
       "sold": "",
-      "in_stock": true,
+      "in_stock": false,
       "listing_id": "1732119184214102029",
       "image_urls": []
     },
@@ -741,7 +700,7 @@
     },
     {
       "name": "Power Wellness Trio for Stress, Gut & Immune - World's First 3-in-1 Pre, Post, Probiotic, Apple Cider Vinegar & Vitamin B12, Ashwagandha & Vitamin D Gummies. Gluten-Free, Vegan, Non-GMO & Gelatin-Free",
-      "price": "$33.75",
+      "price": "$33.20",
       "sold": "",
       "in_stock": true,
       "listing_id": "1731996185723769351",
@@ -875,7 +834,7 @@
     },
     {
       "name": "Clean Towels XL TikTok Shop - Ultra Soft Disposable Bio-Based Face Towel for Skincare Comfort",
-      "price": "$15.00",
+      "price": "$15",
       "sold": "",
       "in_stock": true,
       "listing_id": "1729415750362960893",
@@ -923,7 +882,7 @@
     },
     {
       "name": "HopHorse Unisex Vibratory Plate Machine - Quiet Motor Sturdy Compact Home Exercise Equipment for Calm Use, 180 Speed Control Vibration Trainers, 330 lbs Capacity, Remote, LED Display, 5 Modes, Vertical Stepper, Muscle Building Gear, TikTok Viral Tool",
-      "price": "$45.99",
+      "price": "$52.99",
       "sold": "",
       "in_stock": true,
       "listing_id": "1730146517942505998",
@@ -1071,14 +1030,6 @@
       "image_urls": []
     },
     {
-      "name": "VEV Magnesium Complex Gummies, DeepCalm 14-in-1 Magnesium Citrate with Ashwagandha, L-Theanine, Vitamin D3 & Zinc, Sugar Free, Sleep Support, 90 Count",
-      "price": "$26.90",
-      "sold": "",
-      "in_stock": false,
-      "listing_id": "1730964753731195762",
-      "image_urls": []
-    },
-    {
       "name": "Kind Patches, Dream Patches, Support Quality Rest, 8 Hour Effect, Melatonin, Valerian Root, Magnesium L-Threonate, Ashwagandha, Nano",
       "price": "$14.99",
       "sold": "",
@@ -1116,6 +1067,207 @@
       "sold": "",
       "in_stock": true,
       "listing_id": "1729385759366878114",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Basic High-Waist Thermal Ankle Leggings - Fleece-Lined, Fake Sheer, Tummy Control Shaping Tights with Push-Up, High-Stretch Reinforced Gusset Crotch, Slip-Resistant Fit, Skin-Tone Base, Compatible with Jackets Puffer Fabric,christmas gift ideas",
+      "price": "$9.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732688629696533320",
+      "image_urls": []
+    },
+    {
+      "name": "ALEADER Women's Classic Waterproof Down Snow Boots, Soft Lace-Up Buckle Footwear, Warm Insulated Non-Slip Mid-Calf Outdoor Boots for Cold Snowy Weather, Women Gifts Christmas Wishlist Inspo",
+      "price": "$53.59",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1729579932037452568",
+      "image_urls": []
+    },
+    {
+      "name": "10 Ft Halloween Inflatables Outdoor Decorations，Halloween Inflatable Carriage with Build-in LEDs Halloween Blow Up for Yard, Halloween Party Decoration Halloween Decor Outside",
+      "price": "$36.79",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1731990071853617159",
+      "image_urls": []
+    },
+    {
+      "name": "GOOSH 7.5 FT Christmas Inflatable Monster Truck Festive Party Supply, Scary Holiday Decor with Santa Claus, Presents, Built-in Lights, Outdoor Indoor Decorative Party Decoration Supplies for Yard Garden Lawn,christmas decor",
+      "price": "$69.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1729720977930162873",
+      "image_urls": []
+    },
+    {
+      "name": "Pearl Glitter Eyeshadow Pencil Cosmetic Set Matte Waterproof Sweatproof Non Fading Colorful Glossy Eyeliner Pens Easy To Apply Long Lasting Natural Makeup",
+      "price": "$12.66",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1730999726820332296",
+      "image_urls": []
+    },
+    {
+      "name": "Classic Horror Movie Poster Print Flannel Nap & Decorative Blanket - Iconic Vintage Cult Cinema Design, Ultra Soft Plush, Warm, Cozy, Breathable, Lightweight, Anti-Pilling, Multi-Size, Indoor/Outdoor Throw - Ideal for Movie Nights, Halloween Gifting, Hall",
+      "price": "$13.65",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732443251331731601",
+      "image_urls": []
+    },
+    {
+      "name": "NO.1 BTLLSSH False Eyelashes 18mm 3 Styles 27 Pair PACK Mix Cross Natural Look Luxury Volume Faux Mink Lashes Reusable Strip Lashes, Mulitpack Makeup Cosmetic",
+      "price": "$16.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1731295017147666576",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Winter Thickened Down Jacket Warm Long Puffer Coat Fleece Lined Parka Outerwear with Faux Fur Hood Tops Womenswear Long Sleeve",
+      "price": "$46.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732547837030667258",
+      "image_urls": []
+    },
+    {
+      "name": "2027 New Winter Women's Snow Boots Insulated Waterproof Winter Boots for Women Warm Fur Lined Booties High heeled Snow Boots Lace Up Mid Calf Design Faux Fur Cozy Warm Black Furboots Walking Shoes",
+      "price": "$19.98",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732138464626512591",
+      "image_urls": []
+    },
+    {
+      "name": "Women’s retro fleece pants—mid-rise design, stretchy fabric, relaxed fit, suitable for autumn/winter streetwear; athletic casual long pants with an adjustable drawstring waistband.",
+      "price": "$12.80",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732612101565944028",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Christian Clothing Oversized Boxy Hoodie Sweatshirt - \"God Is Good All Time\" Quote, 50%Cotton 50%Polyester, Soft Breathable Long-Sleeve Loose Pullover, Fall Winter Minimalist Outdoor Women's Clothes",
+      "price": "$19.90",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732728997764829721",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Waterproof Cold-Proof Winter Snow Boots - Soft Suede, Warm Fur-Lined Platform Walking Shoes with Anti-Slip Sole, Lace + Velcro Closure, Multi-Size Winter Gear for Adventure & Everyday Use,gift ideas",
+      "price": "$19.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732606376783483533",
+      "image_urls": []
+    },
+    {
+      "name": "IcyMe Ice Roller & Jade Gua Sha Set - BAIMEI Beauty Instrument, Facial Care Tools for At Home Facial, Reduces Puffy Skin, Skincare Gifts for Women,thanksgiving,christmas",
+      "price": "$10.96",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1729443009278612190",
+      "image_urls": [
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/19f210147716403188001e6ed91ce462~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": false
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/214e7b258e1c4e118051f371cde4949d~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": true
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/83948513d04c49eab340fa39edd3f9b6~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": true
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/963aa2b785f24abf8391b391bd2700f6~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": true
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/db4309f6c83d4126b5eae9597c5df025~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": false
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ae13ed1429cc454e886d0e30ca6bcfe0~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": false
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5e4b9e19982d40ac9779639dc1380ce8~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": true
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/19a178c877ca4fc5857a94d6c197a77e~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": false
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/674737cd5c9a4b18ad1812c1e86c02b8~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": false
+        },
+        {
+          "url": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/eb7391c331f24b8d992b44e34bc74a4c~tplv-fhlh96nyum-crop-jpeg:800:800.jpeg?dr=12189&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=useast5&from=3376456192",
+          "shows_person": false
+        }
+      ]
+    },
+    {
+      "name": "Women's Plus-Size Warm Fleece-Lined Low-Top Sneakers, Lowtop Casual Sneakers, Casual Lifestyle Sneakers, Casual Shoes for Fall & Winter, Comfortable for Indoor and Outdoor Wear, Winter Shoes",
+      "price": "$13.76",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1731606094029557804",
+      "image_urls": []
+    },
+    {
+      "name": "[Full 12 Black Slay Girl Zodiac Team] Black Slay Girl Hoodie, Astrology Hoodie for Women, Black Girl Zodiac Graphic Hoodie, Cute Astrology Gift, Horoscope Pullover, Zodiac Sign Apparel, Birthday Gift for Astrology Lovers, Pink Brown Hoodie - TrendWear USA",
+      "price": "$24.40",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732721448563413990",
+      "image_urls": []
+    },
+    {
+      "name": "Stylish Leopard Print Crew Neck Sweatshirt - Fashion Sweatshirts for Women - Soft, Casual, Warm, and Cozy Winter and Fall Clothing for Ladies",
+      "price": "$9.94",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1731934410671428265",
+      "image_urls": []
+    },
+    {
+      "name": "67in Aluminium Alloy Adjustable Camera & Mobile Phone Tripod Stand - Portable Metal Telescopic Stick, Wireless Bluetooth Remote Control, Rotating Stabilizing Mount, Detachable Universal Fit for iPhone/Android Smartphones & Devices (Home, Travel)",
+      "price": "$12.60",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1731607363457880234",
+      "image_urls": []
+    },
+    {
+      "name": "Gia Women's 2-Piece Athletic Hooded Sweatsuit Set, Cozy Soft Reversible Adjustable Lightweight Loose-Fit Plus Size Oversized Hoodie & Jogger Lounge Outfit, Fall Casual Travel Airport Wear, women sweatsuit sets",
+      "price": "$9.88",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1729534611204248735",
+      "image_urls": []
+    },
+    {
+      "name": "Women's Plus Size Ribbed 2-Piece Pajama Set, Matching Long Sleeve Side Slit Tunic Top & Wide Leg Trouser, Casual Chic Elegant Loungewear, Comfortable Fit Women's Pajamas Set for Christmas",
+      "price": "$9.99",
+      "sold": "",
+      "in_stock": true,
+      "listing_id": "1732736172584571039",
+      "image_urls": []
+    },
+    {
+      "name": "VEV Magnesium Complex Gummies, DeepCalm 14-in-1 Magnesium Citrate with Ashwagandha, L-Theanine, Vitamin D3 & Zinc, Sugar Free, Sleep Support, 90 Count",
+      "price": "$26.90",
+      "sold": "",
+      "in_stock": false,
+      "listing_id": "1730964753731195762",
       "image_urls": []
     },
     {

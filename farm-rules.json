@@ -1,6 +1,6 @@
 {
   "about": "THE ONE MASTER RULES FILE for Glam's TikTok Shop farm. The farm runner, Mila's QC handoff and the farm page all read their rules from here, live. To change a rule: Glam approves it, it is edited here once, then `python3 farm-runner/runner.py check-rules` proves the file is complete. Words in {curly braces} inside a law are filled from \"numbers\", so a number is changed in one spot. The old playbook, runbook and test log are kept read-only in archive/.",
-  "version": "2026-12-27a",
+  "version": "2026-12-27b",
   "approved_by": "Glam",
   "numbers": {
     "max_spoken_words_per_line": 12,
@@ -71,7 +71,7 @@
     {
       "n": 10,
       "name": "Checks",
-      "text": "Mila's frame-by-frame check and scorecard, then Glam. Mila's PASS covers only the exact builds she was handed."
+      "text": "Mila's frame-by-frame check and scorecard, then a genuine independent Onyx review privately, then Glam only for the finished exact work. A failed or unfinished item stays out of the owner Inbox and goes back to its maker for correction. Mila's PASS covers only the exact builds she was handed; Onyx is a reviewer, never the owner approval."
     },
     {
       "n": 11,
@@ -177,8 +177,8 @@
     },
     {
       "id": "qc",
-      "title": "Mila checks every step",
-      "text": "Mila is in charge of quality control; the maker never checks her own work. A fail goes back to the agent who did it with what's wrong written down."
+      "title": "Mila checks every step; Onyx independently checks finished work",
+      "text": "Mila is in charge of quality control; the maker never checks her own work. A fail goes back to the agent who did it with what's wrong written down. Before any finished deliverable goes to Glam's HQ Inbox, Mila checks the real exact deliverable, then actual Onyx independently reviews it privately. Verify that the content entertains, teaches or connects and offers a clear next step; obvious defects and any Onyx corrections go directly back to the maker for private correction and renewed exact review, not to Glam. Only finished work that passes both checks reaches Glam for final review. Onyx's review is not owner approval; exact Glam Approve and native platform confirmation still control every posting, scheduling, publishing or spending action."
     },
     {
       "id": "freeze",
@@ -1109,7 +1109,7 @@
       "by": [
         "Mila"
       ],
-      "job": "Check every build in the QC handoff folder frame by frame, bottle first, then the lines word for word against the approved script, using your scorecard. Sign your verdict with runner.py mila-sign (PASS or FAIL, covering the exact build files) and drop it in the Glam Claude Handoff folder; only a signed verdict counts. Your PASS covers only the exact builds you were handed.",
+      "job": "Check every build in the QC handoff folder frame by frame, bottle first, then the lines word for word against the approved script, using your scorecard. Sign your verdict with runner.py mila-sign (PASS or FAIL, covering the exact build files) and drop it in the Glam Claude Handoff folder; only a signed verdict counts. Your PASS covers only the exact builds you were handed. Before handoff to Glam's HQ Inbox, check that the finished content entertains, teaches or connects and has a clear next step. Hand the exact private deliverable to actual Onyx for independent review; any correction returns to the original maker and both checks must pass for the corrected version. Do not put unfinished or failed work in Glam's Inbox.",
       "inputs": [
         "every build",
         "the approved script",
@@ -1140,10 +1140,10 @@
       "needs": [
         "Mila (an AI agent that can watch the video frame by frame and hear the audio)"
       ],
-      "hands_to": "Glam (final review in HQ: exact Approve or Redo with notes; Indigo may post or schedule only the exact approved placement with any required native confirmation)"
+      "hands_to": "Actual Onyx (independent private review, not owner approval), then Glam (final review in HQ only after both checks pass; exact Approve or Redo with notes; Indigo may post or schedule only the exact approved placement with any required native confirmation)"
     }
   ],
-  "_note_flow": "Glam, Nov 25: \"I want it to go ahead after Mila approve it. I want it to go ahead and make the damn video, and then I'll approve it. Don't wait for me ... to make the video.\" Mila approves the script and the model photo; the video is built at once; Mila frame-checks it; Glam rules once on the finished video (Approve or Redo with notes). The posting freeze was lifted December 20. Fresh exact Glam HQ approval and any required native platform confirmation are still required before Indigo schedules or posts; the runner never posts.",
+  "_note_flow": "Glam, Nov 25: \"I want it to go ahead after Mila approve it. I want it to go ahead and make the damn video, and then I'll approve it. Don't wait for me ... to make the video.\" Mila approves the script and the model photo; the video is built at once; Mila frame-checks the exact finished video, actual Onyx independently checks it privately, obvious/Onyx fixes return to the creator for private correction and both reviews of the revised exact file; only then Glam rules once on the finished video (Approve or Redo with notes). The posting freeze was lifted December 20. Fresh exact Glam HQ approval and any required native platform confirmation are still required before Indigo schedules or posts; the runner never posts.",
   "mila_signing": {
     "public_key": "60705cf5c769b7d958f60ca0b89c3e6efe548c132122f46c11f6e092cd7b9fb7",
     "how": "Mila reviews in her own session, then runs the Mila sign workflow (.github/workflows/mila-sign.yml) with her verdict and her session id. Only that workflow holds her private key (made from the repo secret MILA_SIGNING_SEED). The runner checks the signature with this public key; a typed 'checker: Mila' or '--by Mila' alone never counts.",

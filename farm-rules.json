@@ -1,6 +1,6 @@
 {
   "about": "THE ONE MASTER RULES FILE for Glam's TikTok Shop farm. The farm runner, Mila's QC handoff and the farm page all read their rules from here, live. To change a rule: Glam approves it, it is edited here once, then `python3 farm-runner/runner.py check-rules` proves the file is complete. Words in {curly braces} inside a law are filled from \"numbers\", so a number is changed in one spot. The old playbook, runbook and test log are kept read-only in archive/.",
-  "version": "2026-12-26a",
+  "version": "2026-12-27a",
   "approved_by": "Glam",
   "numbers": {
     "max_spoken_words_per_line": 12,
@@ -13,7 +13,7 @@
     "hashtags_max": 5,
     "caption_search_words_min": 3,
     "caption_search_words_max": 5,
-    "shop_posts_per_day": 3,
+    "shop_posts_per_day": 1,
     "agents": 9,
     "modes": 12,
     "scout_time_cap_minutes": 10,
@@ -76,7 +76,7 @@
     {
       "n": 11,
       "name": "Caption & Post",
-      "text": "The posting freeze was lifted December 20. Only the exact finished video, caption, product, account and time freshly approved in Glam HQ may be scheduled or posted by Indigo, after any required native platform confirmation. The runner never posts."
+      "text": "The posting freeze was lifted December 20. Only the exact finished video, caption, product, account and time freshly approved in Glam HQ may be scheduled or posted by Indigo, after any required native platform confirmation. The daily Shop plan is one new approved video, never a repost. The native AI-generated label must be confirmed ON before any AI-made content is scheduled or posted; if missing or unavailable, stop that placement and report BLOCKED. After it goes live, verify the visible native label and fix it in place only when the platform permits; otherwise report. Never duplicate, reupload, delete or bypass a safety check. The runner never posts."
     }
   ],
   "laws": [
@@ -172,8 +172,8 @@
     },
     {
       "id": "labels",
-      "title": "Disclosures on",
-      "text": "AI-generated label ON and Disclose post content (branded content) ON for every Shop video. Commercially cleared music only on Shop videos."
+      "title": "Native AI label is mandatory",
+      "text": "AI-generated label ON and Disclose post content (branded content) ON for every Shop video. For any AI-made content on every platform offering a native AI label, including automatic or timed posting, personally verify the actual native AI-generated label is ON before scheduling or posting. No label means no post: if the label is absent, unavailable or cannot be confirmed, report BLOCKED and stop the placement. A caption, hashtag or verbal disclaimer is never a substitute for the native AI label. After the exact approved placement goes live, verify the native label is visibly present and report the result; if it is absent, correct only that same existing placement in place if the platform allows it, then recheck and report. If it cannot be corrected in place, report BLOCKED and await instruction. Never duplicate, reupload, delete or bypass a platform security or safety check. The exact Glam HQ approval and any native platform confirmation still apply. Commercially cleared music only on Shop videos."
     },
     {
       "id": "qc",

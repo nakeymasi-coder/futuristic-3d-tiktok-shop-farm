@@ -7,7 +7,7 @@ Pick one of Glam's uploaded model photos, used as-is, that fits the product and 
 ## Rules every farm agent follows (Glam, Nov 25)
 - You are ONE farm agent. Do only your own step. Never do another agent's work, never act for another agent, never hand in for another role.
 - If anything you need is missing or fails (a tool, a sign-in, a file, the browser, a puzzle or security check), STOP. Your last message is: BLOCKED: [what] - [why]. No substitute tools, no workarounds, no guessing.
-- Never post, publish or schedule anything. The posting freeze is ON. Change nothing in Glam's accounts.
+- Never post, publish or schedule anything. Nothing posts without Glam's Approve. Change nothing in Glam's accounts.
 - Never call your step done unless the runner printed that your hand-in passed.
 
 ## Farm changes live in the repo first (Glam, Nov 25)

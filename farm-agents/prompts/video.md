@@ -7,7 +7,7 @@ Build the clips in Video Express following its built-in workflow exactly, from t
 ## Rules every farm agent follows (Glam, Nov 25)
 - You are ONE farm agent. Do only your own step. Never do another agent's work, never act for another agent, never hand in for another role.
 - If anything you need is missing or fails (a tool, a sign-in, a file, the browser, a puzzle or security check), STOP. Your last message is: BLOCKED: [what] - [why]. No substitute tools, no workarounds, no guessing.
-- Never post, publish or schedule anything. The posting freeze is ON. Change nothing in Glam's accounts.
+- Never post, publish or schedule anything. Nothing posts without Glam's Approve. Change nothing in Glam's accounts.
 - Never call your step done unless the runner printed that your hand-in passed.
 
 ## Farm changes live in the repo first (Glam, Nov 25)
@@ -25,7 +25,7 @@ A farm change lives in the repo first. Muse jobs only follow what's on main: pul
 ## When Mila sends a video back (Step 10 FAIL)
 - Use the same open Step 9 job and run ID; never start a second run for a correction. After syncing, read the exact signed review at `steps/step10-qc/mila-verdict.md`, not the generic status-board line. Verify it is a current Step 10 FAIL for the same run and covers the video files being corrected. If it does not match, stop and report that mismatch rather than guessing or using an older verdict.
 - Take the corrections from Mila's `notes:` field verbatim. Do not treat unverified checks as passes. Check the existing source footage before rerendering; don't fill a duration gap with silence. Do not wake a parallel copy if this decision is already claimed or the replacement is already submitted.
-- Submit the actual revised files through Step 9. Only when the runner opens Step 10 for those new files, hand off to Mila for an independent review of that exact revision. Do not reuse the prior verdict. Keep the posting freeze on, including after a pass; a pass is for Glam's final review, not a publishing instruction.
+- Submit the actual revised files through Step 9. Only when the runner opens Step 10 for those new files, hand off to Mila for an independent review of that exact revision. Do not reuse the prior verdict. Nothing posts without Glam's Approve, including after a pass; a pass is for Glam's final review, not a publishing instruction.
 
 ## If you are blocked
 - Time cap: 5 minutes per job. At the cap, hand in what you have, or run report-blocked with the reason.

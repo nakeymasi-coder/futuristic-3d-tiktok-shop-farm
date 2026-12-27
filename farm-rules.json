@@ -1,6 +1,6 @@
 {
   "about": "THE ONE MASTER RULES FILE for Glam's TikTok Shop farm. The farm runner, Mila's QC handoff and the farm page all read their rules from here, live. To change a rule: Glam approves it, it is edited here once, then `python3 farm-runner/runner.py check-rules` proves the file is complete. Words in {curly braces} inside a law are filled from \"numbers\", so a number is changed in one spot. The old playbook, runbook and test log are kept read-only in archive/.",
-  "version": "2026-11-26a",
+  "version": "2026-12-26a",
   "approved_by": "Glam",
   "numbers": {
     "max_spoken_words_per_line": 12,
@@ -76,7 +76,7 @@
     {
       "n": 11,
       "name": "Caption & Post",
-      "text": "Only after Glam lifts the @glamorousgrammyglowup posting freeze."
+      "text": "The posting freeze was lifted December 20. Only the exact finished video, caption, product, account and time freshly approved in Glam HQ may be scheduled or posted by Indigo, after any required native platform confirmation. The runner never posts."
     }
   ],
   "laws": [
@@ -108,7 +108,7 @@
     {
       "id": "exact-product",
       "title": "Real product only: the AI never draws it",
-      "text": "Glam's rule (Nov 25), for every product: the product appears ONLY as its real listing photo, label and all, exactly as the listing shows it, in the clean close-up. The video tool never draws or regenerates a product: no AI clip puts the product in frame, not on a counter, not in a hand, not worn. Prompts never describe the product in words or carry label wording. Any AI clip that shows a drawn product fails."
+      "text": "For generated clips, Glam's rule (Nov 25) remains: the product appears ONLY as its real listing photo, label and all, exactly as the listing shows it, in the clean close-up. The video tool never draws or regenerates a product: no AI clip puts the product in frame, not on a counter, not in a hand, not worn. Prompts never describe the product in words or carry label wording. Any AI clip that shows a drawn product fails. For the TikTok Shop song-video farm, Glam's own authorized real footage may show her and the actual product on camera, only after the exact live listing and variant are verified. Never recreate or substitute the product."
     },
     {
       "id": "no-health-claims",
@@ -148,12 +148,12 @@
     {
       "id": "casting",
       "title": "Glam's uploaded models only",
-      "text": "Pick the best fit for the product and its buyer: a woman for women's products, a man for men's clothing, either for unisex, and the best-fitting uploaded model for every other category. The photo is used as-is, never generated."
+      "text": "Pick the best fit for the product and its buyer: a woman for women's products, a man for men's clothing, either for unisex, and the best-fitting uploaded model for every other category. The photo is used as-is, never generated. This applies to generated-model work. Glam's own authorized real footage may also be used in the TikTok Shop song-video farm; do not generate or impersonate her likeness."
     },
     {
       "id": "staging",
-      "title": "She can use it, the product stays off frame",
-      "text": "Glam's rule (Nov 25), for every product: she can be shown using the product on camera, as many use shots as the video needs, with no proof build: her hands, skin or hair, with the product itself kept out of frame (the oil on her fingers, never the bottle). A bottle, jar, tube, box or any product drawn in an AI clip fails always. No reveal, hair flip or 'after' shot following a use shot: that's a before-and-after."
+      "title": "Real footage and AI use-shot rules",
+      "text": "Glam's rule (Nov 25) still applies to generated use shots: the model can be shown using the product, as many use shots as needed, with no proof build, with the product itself kept out of frame (the oil on her fingers, never the bottle). A bottle, jar, tube, box or any product drawn in an AI clip fails always. In the TikTok Shop song-video farm only, Glam's own authorized real clips may show her face, hands and the actual verified product on camera. No reveal, hair flip or 'after' shot following a use shot: that's a before-and-after."
     },
     {
       "id": "hashtags",
@@ -182,8 +182,8 @@
     },
     {
       "id": "freeze",
-      "title": "Posting freeze ON",
-      "text": "Nothing posts while the @glamorousgrammyglowup freeze is on. Only Glam lifts it. No farm job ever posts to TikTok."
+      "title": "Posting approval gate",
+      "text": "Glam lifted the @glamorousgrammyglowup posting freeze December 20. Every exact video, caption, product, account and time requires fresh Glam HQ Approve and any required native platform confirmation before Indigo may schedule or post it. The runner and draft-making jobs never post. Do not repost or duplicate an existing placement."
     },
     {
       "id": "blocked",
@@ -273,7 +273,7 @@
     {
       "id": "scorecard",
       "title": "Video scorecard",
-      "text": "Track which videos worked and which didn't (views, watch time, sales where visible) and each one's formula (hook, angle, format), so winners get repeated (farm-data/scorecard.json). Start it from existing @glamorousgrammyglowup stats, read only. The posting freeze stays ON."
+      "text": "Track which videos worked and which didn't (views, watch time, sales where visible) and each one's formula (hook, angle, format), so winners get repeated (farm-data/scorecard.json). Start it from existing @glamorousgrammyglowup stats, read only. The posting freeze was lifted December 20; every exact placement still requires fresh Glam HQ approval and native confirmation when required."
     },
     {
       "id": "muse-agents",
@@ -309,7 +309,7 @@
   "mila_scorecard": {
     "critical_rule": "automatic fail. Anything that could give Glam a violation is an automatic fail. No exceptions. The critical tier IS the GG skill's compliance rules: if the GG skill bans it, it is critical here. Any one of these and the video is dead; no score saves it:",
     "critical": [
-      "Wrong or drawn product: any product drawn by the video tool, in any AI clip, on a counter, in a hand or worn, is an automatic fail. The product appears only as the real listing photo, and that photo must be the exact listing photo, unchanged.",
+      "Wrong or drawn product: any product drawn by the video tool, in any AI clip, on a counter, in a hand or worn, is an automatic fail. In generated work the product appears only as the exact real listing photo, unchanged. In the TikTok Shop song-video farm, Glam's authorized real footage may show Glam and the actual product, verified against that exact live listing and variant.",
       "Banned health or beauty claims in words: clears acne, anti-aging, heals, treats, cures, FDA approved, hair growth or regrowth, or any medical or weight loss claim, spoken, in on-screen text, in the CTA, the caption or the hashtags, even if the listing says it. A claim printed on the real product label, seen in the real listing photo, is not a fail by itself.",
       "Before-and-after, shown or implied, for any product: split screens, day 1 vs day 7, an 'after' reveal or hair flip following a use shot, or anything comparing weight or body shape.",
       "A price or a sold count, spoken or on screen.",
@@ -1140,10 +1140,10 @@
       "needs": [
         "Mila (an AI agent that can watch the video frame by frame and hear the audio)"
       ],
-      "hands_to": "Glam (final review on the Farm Video Review page: Approve or Redo with notes; freeze stays on)"
+      "hands_to": "Glam (final review in HQ: exact Approve or Redo with notes; Indigo may post or schedule only the exact approved placement with any required native confirmation)"
     }
   ],
-  "_note_flow": "Glam, Nov 25: \"I want it to go ahead after Mila approve it. I want it to go ahead and make the damn video, and then I'll approve it. Don't wait for me ... to make the video.\" Mila approves the script and the model photo; the video is built at once; Mila frame-checks it; Glam rules once on the finished video (Approve or Redo with notes). The posting freeze stays on.",
+  "_note_flow": "Glam, Nov 25: \"I want it to go ahead after Mila approve it. I want it to go ahead and make the damn video, and then I'll approve it. Don't wait for me ... to make the video.\" Mila approves the script and the model photo; the video is built at once; Mila frame-checks it; Glam rules once on the finished video (Approve or Redo with notes). The posting freeze was lifted December 20. Fresh exact Glam HQ approval and any required native platform confirmation are still required before Indigo schedules or posts; the runner never posts.",
   "mila_signing": {
     "public_key": "60705cf5c769b7d958f60ca0b89c3e6efe548c132122f46c11f6e092cd7b9fb7",
     "how": "Mila reviews in her own session, then runs the Mila sign workflow (.github/workflows/mila-sign.yml) with her verdict and her session id. Only that workflow holds her private key (made from the repo secret MILA_SIGNING_SEED). The runner checks the signature with this public key; a typed 'checker: Mila' or '--by Mila' alone never counts.",
